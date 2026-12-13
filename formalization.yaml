@@ -160,7 +160,7 @@ alignment:
       lean: "ExactOneCarryPascalClique.sharpness_top_digit_family"
       module: "Challenge"
       status: proved
-      note: "Universal sharpness: for every odd prime p and k >= 1, there exists an exact-1 Pascal clique in [0, p^k) of exact size ((p - 1)/2) * ((p + 1)/2)^(k - 1) + 1."
+      note: "Universal exact attainment: for every odd prime p and k >= 1, there exists an exact-1 Pascal clique in [0, p^k) of exact size ((p - 1)/2) * ((p + 1)/2)^(k - 1) + 1 (constructed in the proof via the top-digit carry family)."
     - source: "C03 (Challenge.lean)"
       lean: "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3"
       module: "Challenge"

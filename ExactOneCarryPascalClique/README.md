@@ -4,7 +4,7 @@ This library is a standalone, pure-kernel Lean 4 (`v4.35.0`) formalization for `
 
 **Coverage Summary:** **`5` of `5` (`100%`)** main results and **`5` of `5` (`100%`)** abstract claims (**`5` of `5` [`100%`] total compared claims**) are proved `exact` unconditionally in pure Lean 4 kernel:
 - Main sharp exponential upper bound `|A| ≤ ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1` for every odd prime `p` and `k ≥ 1` (`exact_one_carry_pascal_clique_bound`).
-- Universal exact attainment for every odd prime `p` and `k ≥ 1` (`sharpness_top_digit_family`).
+- Universal exact attainment for every odd prime `p` and `k ≥ 1` (`sharpness_top_digit_family`, proved via the top-digit carry family construction).
 - Mixed non-top-carry extremizer `{10, 11, 14, 18, 21}` at `(p, k) = (3, 3)` (`obstruction_non_top_carry_p3_k3`).
 - Even-prime breakdown `{4, 5, 6}` at `p = 2, k = 3` (`necessity_even_prime_p2_exceeds_formula`).
 - Composite-modulus breakdown `{4, 5, 6, 7, 8}` at `m = 9, k = 1` (`necessity_composite_m9_breaks_top_digit_family`).

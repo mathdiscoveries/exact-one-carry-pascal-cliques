@@ -233,9 +233,9 @@ private lemma exactPrimePowerDvd_of_top_carry {p h m d₁ d₂ r₁ r₂ : ℕ}
     have hle : (2 : ℕ) ≤ 1 := by exact_mod_cast h2
     omega
 
-/-- Universal sharpness (`0 sorry`): for every odd prime `p` and `k ≥ 1`, the top-digit carry
-family `A*(p, k)` achieves exact cardinality `((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1` and
-satisfies `p ‖ C(a + b, a)` for all distinct `a, b ∈ A*(p, k)`. -/
+/-- Universal exact attainment: for every odd prime `p` and `k ≥ 1`, there exists an exact-1 Pascal
+clique `A ⊆ [0, p^k)` of exact cardinality `((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1`.
+The proof constructs this attaining clique using the top-digit carry family `A*(p, k)`. -/
 theorem sharpness_top_digit_family (p k : ℕ) (hp : p.Prime) (hodd : Odd p) (hk : 1 ≤ k) :
     ∃ A : Finset ℕ,
       A.card = ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1 ∧ IsExactOnePascalClique p k A := by

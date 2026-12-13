@@ -17,7 +17,7 @@ Standalone Palomar Comparator specification (`comparator.json`) for
 `ExactOneCarryPascalClique`. Exposes two tactic-free public definitions
 (`ExactPrimePowerDvd`, `IsExactOnePascalClique`) and all 5 compared
 theorem statements (the sharp `((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1`
-bound for odd primes `p` and `k ≥ 1`, universal top-digit sharpness,
+bound for odd primes `p` and `k ≥ 1`, universal exact attainment of the bound,
 mixed non-top-carry extremizer at `(p, k) = (3, 3)`, failure of the formula
 at `p = 2, k = 3`, and failure of the top-digit family at composite `m = 9`)
 with `sorry` proofs; `Solution.lean` re-exports the complete pure-kernel
@@ -47,8 +47,9 @@ theorem exact_one_carry_pascal_clique_bound (p k : ℕ) (hp : p.Prime) (hodd : O
     A.card ≤ ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1 := by
   sorry
 
-/-- Universal sharpness: for every odd prime `p` and `k ≥ 1`, there exists an exact-1 Pascal
-clique in `[0, p^k)` of exact cardinality `((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1`. -/
+/-- Universal exact attainment: for every odd prime `p` and `k ≥ 1`, there exists an exact-1 Pascal
+clique in `[0, p^k)` of exact cardinality `((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1`
+(constructed in the proof via the top-digit carry family). -/
 theorem sharpness_top_digit_family (p k : ℕ) (hp : p.Prime) (hodd : Odd p) (hk : 1 ≤ k) :
     ∃ A : Finset ℕ,
       A.card = ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1 ∧ IsExactOnePascalClique p k A := by

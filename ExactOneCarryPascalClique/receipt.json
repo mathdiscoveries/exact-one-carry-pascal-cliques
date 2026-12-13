@@ -35,7 +35,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 69,
+      "line": 70,
       "kind": "division_operator",
       "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
       "snippet": "((2 - 1) / 2) * ((2 + 1) / 2) ^ (3 - 1) + 1 < ({4, 5, 6} : Finset ℕ).card",
@@ -50,7 +50,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 69,
+      "line": 70,
       "kind": "nat_truncating_sub",
       "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
       "snippet": "((2 - 1) / 2) * ((2 + 1) / 2) ^ (3 - 1) + 1 < ({4, 5, 6} : Finset ℕ).card",
@@ -64,7 +64,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 54,
+      "line": 55,
       "kind": "division_operator",
       "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
       "snippet": "A.card = ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1 ∧ IsExactOnePascalClique p k A",
@@ -79,7 +79,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 54,
+      "line": 55,
       "kind": "nat_truncating_sub",
       "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
       "snippet": "A.card = ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1 ∧ IsExactOnePascalClique p k A",
@@ -113,7 +113,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "ExactOneCarryPascalClique/Sanity.lean",
   "source_files": 16,
-  "sources_sha256": "84caccfb8b803e1e9bde97013dad565b3e3a918565a7360c5ada070693cf3326",
+  "sources_sha256": "1955b24d3d4a373d146af120c6f48ad0d94be0e7cd5842e040b0e1f130fc4c3a",
   "per_file_sha256": {
     "ExactOneCarryPascalClique.lean": "b022b30f218fd737ac0d67acd83bace5f9ad7fbaf28b4476b72f1620a4b3e46c",
     "ExactOneCarryPascalClique/Defs.lean": "bb30034f67e88f735e6afb2a133256871b42890c509151cf93aefe308a6e7e9f",
@@ -128,12 +128,12 @@
     "ExactOneCarryPascalClique/M009.lean": "9e007310cd817d64e8a911954cb82aac79642bed0754022cf298b46f5e11b5e8",
     "ExactOneCarryPascalClique/M010.lean": "55fbc35f5455db5101db8d0b24fda7d516dbe7b9346e25067bf068e15ad23c20",
     "ExactOneCarryPascalClique/M011.lean": "d5ed82144d84f50b2f52795659a8459e21716d43c564bb799f572da09201126d",
-    "ExactOneCarryPascalClique/Main.lean": "eb0f5241314b0b8e0b8ecf2877a1bcdefe359438c4ac4af0bc0626643e43ea09",
+    "ExactOneCarryPascalClique/Main.lean": "0bf63deeda63ae27d937cae0a579a0e64cf89ea61e1ef7f2c64334dfae395a16",
     "ExactOneCarryPascalClique/Sanity.lean": "8a8344c402ff3ab74311bfd07eac764afbbf9b1a5b01484a05c613d3ca1c8273",
-    "ExactOneCarryPascalClique/Verify.lean": "67d684c10d14c9559ee8fae01f801c4a501c70c5ece2048f91f22d113a2d9bb1"
+    "ExactOneCarryPascalClique/Verify.lean": "42463325c58618f2ddceaa83a9d4d5a8032631f011180bd4c497042f244364a0"
   },
   "inputs_sha256": {
-    "ExactOneCarryPascalClique/Verify.lean": "67d684c10d14c9559ee8fae01f801c4a501c70c5ece2048f91f22d113a2d9bb1",
+    "ExactOneCarryPascalClique/Verify.lean": "42463325c58618f2ddceaa83a9d4d5a8032631f011180bd4c497042f244364a0",
     "ExactOneCarryPascalClique.lean": "b022b30f218fd737ac0d67acd83bace5f9ad7fbaf28b4476b72f1620a4b3e46c",
     "ExactOneCarryPascalClique/Defs.lean": "bb30034f67e88f735e6afb2a133256871b42890c509151cf93aefe308a6e7e9f",
     "ExactOneCarryPascalClique/M001.lean": "e07101400d687da81989c112716a51cce20a35e27e0c046cca8c706a53d3e3ff",
@@ -147,7 +147,7 @@
     "ExactOneCarryPascalClique/M009.lean": "9e007310cd817d64e8a911954cb82aac79642bed0754022cf298b46f5e11b5e8",
     "ExactOneCarryPascalClique/M010.lean": "55fbc35f5455db5101db8d0b24fda7d516dbe7b9346e25067bf068e15ad23c20",
     "ExactOneCarryPascalClique/M011.lean": "d5ed82144d84f50b2f52795659a8459e21716d43c564bb799f572da09201126d",
-    "ExactOneCarryPascalClique/Main.lean": "eb0f5241314b0b8e0b8ecf2877a1bcdefe359438c4ac4af0bc0626643e43ea09",
+    "ExactOneCarryPascalClique/Main.lean": "0bf63deeda63ae27d937cae0a579a0e64cf89ea61e1ef7f2c64334dfae395a16",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "577e5b046e52876971ae593afb80b21dc0df28f455a15e5320b76c62ffac90e1"
   },

@@ -13,9 +13,9 @@ Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 - `Challenge.lean`: Standalone Palomar Comparator specification exposing `2` tactic-free public definitions (`ExactPrimePowerDvd`, `IsExactOnePascalClique`) and `5` compared theorems (`exact_one_carry_pascal_clique_bound`, `sharpness_top_digit_family`, `obstruction_non_top_carry_p3_k3`, `necessity_even_prime_p2_exceeds_formula`, `necessity_composite_m9_breaks_top_digit_family`).
 - `Solution.lean`: Re-exports `ExactOneCarryPascalClique` with complete pure-kernel proofs matching `Challenge.lean` (`comparator.json`).
 - `ExactOneCarryPascalClique/Defs.lean`: Tactic-free public definitions matching `Challenge.lean` verbatim.
-- `ExactOneCarryPascalClique/M001.lean`–`M011.lean` and `Main.lean`: Pure-kernel proofs of all `5` compared theorems (Kummer carry characterization, least-significant-digit fiber folding, self-compatible clique bound, pairwise carry-in-free digit folding, extremal rigidity witnesses, cross-fiber shrinkage, universal top-digit sharpness, mixed `(3, 3)` extremizer, `p = 2` breakdown, and `m = 9` breakdown).
+- `ExactOneCarryPascalClique/M001.lean`–`M011.lean` and `Main.lean`: Pure-kernel proofs of all `5` compared theorems (Kummer carry characterization, least-significant-digit fiber folding, self-compatible clique bound, pairwise carry-in-free digit folding, extremal rigidity witnesses, cross-fiber shrinkage, universal exact attainment constructed via the top-digit carry family, mixed `(3, 3)` extremizer, `p = 2` breakdown, and `m = 9` breakdown).
 - `ExactOneCarryPascalClique/Sanity.lean`: Affirmative and negative tests for both public definitions and hypothesis-satisfiability witnesses for both binder-bearing compared theorems.
-- `ExactOneCarryPascalClique/Verify.lean`: `#check` and `#print axioms` audit on the `7` top-level specification declarations (`2` specification definitions and `5` compared theorems; internal helper declarations in `M001`–`M011` are covered transitively via the axioms of the `5` compared theorems).
+- `ExactOneCarryPascalClique/Verify.lean`: `#check` and `#print axioms` audit on the `7` explicitly queried specification declarations (`2` specification definitions and `5` compared theorems), checking axioms for those `7` declarations and every helper declaration actually referenced in their proof terms.
 
 ## Building Locally
 

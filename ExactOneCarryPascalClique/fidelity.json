@@ -1,0 +1,128 @@
+{
+  "schema_version": 2,
+  "target": "ExactOneCarryPascalClique",
+  "spec_module": "Challenge",
+  "sources_sha256": "8165a7afe8c3664b78f4847aec2298ae2a47f99347204476140e68929215a9cc",
+  "verdict": "PASS",
+  "scope": {
+    "claims_total": 5,
+    "claims_exact_in_lean": 5,
+    "claims_external_compute_scale": 0,
+    "audited_public_declarations": 7,
+    "lean_files": 18,
+    "sanity_public_theorems": 6,
+    "summary": "All 5 of 5 ledger claims, 5 of 5 main results and 5 of 5 abstract claims match the compared Lean types. Verify queries two definitions and five theorems. Sanity provides two hypothesis witnesses and four definition tests. No external hypotheses or computation certificates are needed."
+  },
+  "external_hypotheses": [],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "informal_statement": "For every natural numbers $p, k \\in \\mathbb{N}$ such that $p$ is prime (`p.Prime`), $p$ is odd (`Odd p`), and $1 \\le k$, and every finite subset `A : Finset ℕ` satisfying `IsExactOnePascalClique p k A`, we have `A.card ≤ ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1`.",
+      "lean_theorem": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+      "lean_statement_sha256": "2003c053ca398207647194d05f702fefd3c8ea474e63ae15330bee2ac1201f45",
+      "nonvacuous_witness": "ExactOneCarryPascalClique.Sanity.exact_one_carry_pascal_clique_bound_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C02",
+      "informal_statement": "For every natural numbers $p, k \\in \\mathbb{N}$ such that `p.Prime`, `Odd p`, and $1 \\le k$, there exists a finite subset `A : Finset ℕ` with `A.card = ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1` and `IsExactOnePascalClique p k A`.",
+      "lean_theorem": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+      "lean_statement_sha256": "22f5ed7f07ca97f311ca7de3110a131fb835b1251ef89d7af5d9e3ace5d3c2f0",
+      "nonvacuous_witness": "ExactOneCarryPascalClique.Sanity.sharpness_top_digit_family_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C03",
+      "informal_statement": "Closed (zero-binder) proposition: the finite set `{10, 11, 14, 18, 21} : Finset ℕ` has cardinality `5`, satisfies `IsExactOnePascalClique 3 3 {10, 11, 14, 18, 21}`, and has exactly `3` elements strictly less than `18`.",
+      "lean_theorem": "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3",
+      "lean_statement_sha256": "0d02f852364a19c0ae602c8d0064fbb1feab3813a6986bd469412ea96f6668b2",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C04",
+      "informal_statement": "Closed (zero-binder) proposition: the finite set `{4, 5, 6} : Finset ℕ` satisfies `IsExactOnePascalClique 2 3 {4, 5, 6}` and `((2 - 1) / 2) * ((2 + 1) / 2) ^ (3 - 1) + 1 < ({4, 5, 6} : Finset ℕ).card` (i.e., `1 < 3`).",
+      "lean_theorem": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+      "lean_statement_sha256": "f3463d02ed4b1d3654027f308b7f800a4d3de90627679346378a76862c5d0766",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C05",
+      "informal_statement": "Closed (zero-binder) proposition: the finite set `{4, 5, 6, 7, 8} : Finset ℕ` does not satisfy `IsExactOnePascalClique 9 1 {4, 5, 6, 7, 8}`.",
+      "lean_theorem": "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family",
+      "lean_statement_sha256": "bf404e29ad2fc4c91105048196dc46c4fc05727d8d74c656ac169069e7fe4c08",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "division_operator",
+      "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+      "justification": "HDiv.hDiv uses ℕ with divisor 2 in both places. Write the odd prime p = 2h + 1 with h ≥ 1. Then (p − 1)/2 = h and (p + 1)/2 = h + 1 exactly. Neither floor reduces the proposed upper bound."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+      "justification": "HSub.hSub at Nat computes p − 1 and k − 1. Primality and oddness imply p ≥ 3, and 1 ≤ k is explicit. Both differences are ordinary nonnegative differences. At k = 1 the zero exponent yields power 1 and bound (p + 1)/2."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+      "justification": "C04 explicitly compares natural numbers. HDiv.hDiv at Nat floors 1/2 to 0 and 3/2 to 1, with divisor 2. Thus 0 · 1² + 1 = 1 < 3 as claimed. Rational division gives (1/2)(3/2)² + 1 = 17/8 < 24/8 = 3. Only the natural comparison is in the theorem."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+      "justification": "HSub.hSub at Nat computes 2 − 1 = 1 and 3 − 1 = 2 exactly. Neither difference saturates at zero. Division produces the zero first factor, and the exponent remains 2."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+      "justification": "For the witness cardinality, HDiv.hDiv at Nat divides the even naturals p − 1 and p + 1 by the nonzero divisor 2. With p = 2h + 1 the quotients are h and h + 1, exactly the counts of high leading digits and available lower digits."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+      "justification": "HSub.hSub at Nat gives p − 1 = 2h ≥ 2 for an odd prime p = 2h + 1. From k ≥ 1 the exponent m = k − 1 satisfies m + 1 = k. At k = 1 there is one empty lower digit string, so the construction has h + 1 elements. No underflow weakens equality."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "ExactOneCarryPascalClique.ExactPrimePowerDvd",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger §1, line 23 (ExactPrimePowerDvd)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "On all p, m in ℕ the predicate means p divides m and p² does not divide m. This is exponent one for primes. For 9 the two tests use 9 and 81. The definition is false when p is 0 or 1 or m is 0. Sanity checks acceptance of (3, 6) and rejection of (3, 9)."
+    },
+    {
+      "decl": "ExactOneCarryPascalClique.IsExactOnePascalClique",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger §1, line 24 (IsExactOnePascalClique)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "A Finset ℕ counts each member once. The range a < p^k is imposed on every member, with both orders of each distinct pair tested using Nat.choose (a + b) a. No bound on the sum, diagonal condition, primality, parity, positive k or lower size cutoff is added. The empty set qualifies and singletons require the range. Sanity accepts {1, 2} and rejects {0, 1} for (3, 1)."
+    }
+  ]
+}

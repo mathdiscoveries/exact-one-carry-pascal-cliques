@@ -1,0 +1,11 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+    "ExactOneCarryPascalClique.sharpness_top_digit_family",
+    "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3",
+    "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+    "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "abc3bb470a59d4d7a4f269c10342e9aabc84cc43667e2ed155b6ddced7570fe5",
+      "source_lines": 11,
+      "reader_sha256": "d8034d92b9ee8244f89909531b810e3987682b2769d09dab62bc8360753c0d2e",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "ExactOneCarryPascalClique/fidelity.json",
+      "source_sha256": "5cf5f6896f72cc7fdb8aae2e93ec3625e4cef0481b93b49447fae47b02a3318e",
+      "source_lines": 170,
+      "reader_sha256": "e584a7083ae97d4f35cd12bcc1a71c96a4b43155f51ab1b8efd7b58a0067ac22",
+      "reader_lines": 128,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "ExactOneCarryPascalClique/receipt.json",
+      "source_sha256": "44a3583b612bbd2af3c220ca5743f22a186ed5f809d6b8bb583d24147cd2cf8e",
+      "source_lines": 1167,
+      "reader_sha256": "52a18dbd884596241f7c271eb3d9f3a33a95486e64e7cec148c115dfa98eefc5",
+      "reader_lines": 1078,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "481b160d67e958128c1058f95949b9c08f42f14cee21977bfff7e8cfe805ba86",
+      "source_lines": 40,
+      "reader_sha256": "cb59b2366248ef071fbe5c8d4fec2c83f4e94ea15c2d9e413fe51753f2694449",
+      "reader_lines": 42,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "c5b02b4ee7bc61970019769246ae0e2718f2a5e84747d1da6cd03951f530dabd",
+      "source_lines": 178,
+      "reader_sha256": "688aa9264313821f19963d4e0b87000e382da17739810c872736f6169b950acf",
+      "reader_lines": 178,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

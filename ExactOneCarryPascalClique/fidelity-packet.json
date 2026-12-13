@@ -1,0 +1,93 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "ExactOneCarryPascalClique.ExactPrimePowerDvd",
+      "type": "ℕ → ℕ → Prop",
+      "value": "fun (p m : ℕ) => p ∣ m ∧ ¬p ^ 2 ∣ m"
+    },
+    {
+      "kind": "def",
+      "name": "ExactOneCarryPascalClique.IsExactOnePascalClique",
+      "type": "ℕ → ℕ → Finset ℕ → Prop",
+      "value": "fun (p k : ℕ) (A : Finset ℕ) =>\n  (∀ a ∈ A, a < p ^ k) ∧ ∀ a ∈ A, ∀ b ∈ A, a ≠ b → ExactOneCarryPascalClique.ExactPrimePowerDvd p ((a + b).choose a)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+      "statement": "∀ (p k : ℕ), Nat.Prime p → Odd p → 1 ≤ k → ∀ (A : Finset ℕ), ExactOneCarryPascalClique.IsExactOnePascalClique p k A → A.card ≤ (p - 1) / 2 * ((p + 1) / 2) ^ (k - 1) + 1",
+      "statement_sha256": "2003c053ca398207647194d05f702fefd3c8ea474e63ae15330bee2ac1201f45"
+    },
+    {
+      "name": "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family",
+      "statement": "¬ExactOneCarryPascalClique.IsExactOnePascalClique 9 1 {4, 5, 6, 7, 8}",
+      "statement_sha256": "bf404e29ad2fc4c91105048196dc46c4fc05727d8d74c656ac169069e7fe4c08"
+    },
+    {
+      "name": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+      "statement": "ExactOneCarryPascalClique.IsExactOnePascalClique 2 3 {4, 5, 6} ∧ (2 - 1) / 2 * ((2 + 1) / 2) ^ (3 - 1) + 1 < {4, 5, 6}.card",
+      "statement_sha256": "f3463d02ed4b1d3654027f308b7f800a4d3de90627679346378a76862c5d0766"
+    },
+    {
+      "name": "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3",
+      "statement": "{10, 11, 14, 18, 21}.card = 5 ∧ ExactOneCarryPascalClique.IsExactOnePascalClique 3 3 {10, 11, 14, 18, 21} ∧ {x ∈ {10, 11, 14, 18, 21} | x < 18}.card = 3",
+      "statement_sha256": "0d02f852364a19c0ae602c8d0064fbb1feab3813a6986bd469412ea96f6668b2"
+    },
+    {
+      "name": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+      "statement": "∀ (p k : ℕ), Nat.Prime p → Odd p → 1 ≤ k → ∃ (A : Finset ℕ), A.card = (p - 1) / 2 * ((p + 1) / 2) ^ (k - 1) + 1 ∧ ExactOneCarryPascalClique.IsExactOnePascalClique p k A",
+      "statement_sha256": "22f5ed7f07ca97f311ca7de3110a131fb835b1251ef89d7af5d9e3ace5d3c2f0"
+    }
+  ]
+}

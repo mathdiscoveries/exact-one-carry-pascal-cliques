@@ -1,0 +1,44 @@
+{
+  "upload_type": "software",
+  "title": "Sharp Bound for Exact-1 Prime-Power Divisibility Cliques in the 2D Pascal Array",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving the sharp exponential bound |A| <= ((p - 1)/2) * ((p + 1)/2)^(k - 1) + 1 for every odd prime p and k >= 1 over subsets A of {0, ..., p^k - 1} whose distinct pairs satisfy p || C(a + b, a) (exact base-p carry count 1), together with universal sharpness, the (3, 3) mixed non-top-carry extremizer, even-prime p = 2 breakdown, and composite m = 9 breakdown. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "combinatorics",
+    "Kummer theorem",
+    "binomial coefficients",
+    "base-p carries",
+    "Palomar Registry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/exact-one-carry-pascal-cliques",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1001.1783",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2404.04166",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2601.07421",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

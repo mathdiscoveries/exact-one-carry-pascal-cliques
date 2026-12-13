@@ -1,0 +1,1078 @@
+{
+  "status": "PASS",
+  "verify_file": "ExactOneCarryPascalClique/Verify.lean",
+  "print_axioms_statements": 7,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 47,
+      "kind": "division_operator",
+      "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+      "snippet": "A.card ≤ ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 47,
+      "kind": "nat_truncating_sub",
+      "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+      "snippet": "A.card ≤ ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 69,
+      "kind": "division_operator",
+      "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+      "snippet": "((2 - 1) / 2) * ((2 + 1) / 2) ^ (3 - 1) + 1 < ({4, 5, 6} : Finset ℕ).card",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 69,
+      "kind": "nat_truncating_sub",
+      "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+      "snippet": "((2 - 1) / 2) * ((2 + 1) / 2) ^ (3 - 1) + 1 < ({4, 5, 6} : Finset ℕ).card",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 54,
+      "kind": "division_operator",
+      "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+      "snippet": "A.card = ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1 ∧ IsExactOnePascalClique p k A",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 54,
+      "kind": "nat_truncating_sub",
+      "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+      "snippet": "A.card = ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1 ∧ IsExactOnePascalClique p k A",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 5,
+    "exact_lean_claims": 5,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 5,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "ExactOneCarryPascalClique",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "ExactOneCarryPascalClique/Sanity.lean",
+  "source_files": 16,
+  "sources_sha256": "8165a7afe8c3664b78f4847aec2298ae2a47f99347204476140e68929215a9cc",
+  "per_file_sha256": {
+    "ExactOneCarryPascalClique.lean": "b022b30f218fd737ac0d67acd83bace5f9ad7fbaf28b4476b72f1620a4b3e46c",
+    "ExactOneCarryPascalClique/Defs.lean": "bb30034f67e88f735e6afb2a133256871b42890c509151cf93aefe308a6e7e9f",
+    "ExactOneCarryPascalClique/M001.lean": "537ff6d301d91a5baf91ab8bccb409e2ab28431656134c243203443ec39514e8",
+    "ExactOneCarryPascalClique/M002.lean": "4ec5e00d3f2a7329d8c41b79f7f6d97cca237a75cb7803b56447498ac69bb34b",
+    "ExactOneCarryPascalClique/M003.lean": "add9d721b203b7bd8cdf7efe9635980c4a43802b2e6b9092a17780d8326f0241",
+    "ExactOneCarryPascalClique/M004.lean": "079ca5c2fc741314712aed335ce81f79c64304d10bf1a1598878517e9d8d78c5",
+    "ExactOneCarryPascalClique/M005.lean": "bf7728994204a4797b82abd805730c20ba10efc635d2fbbf75208815209676c8",
+    "ExactOneCarryPascalClique/M006.lean": "17f3f7085b47e7838f7fad82756776b9f61bf3e4d712a0cad1d0e3ba44ef40a8",
+    "ExactOneCarryPascalClique/M007.lean": "ae958863e7d8b2c1f7974365e8eeaa309625599fc36a3d14f908aa93cd471741",
+    "ExactOneCarryPascalClique/M008.lean": "ad10f6055adb486d9f8b86346a1d8b49173ff69a1540d923669b09018cdd4bb7",
+    "ExactOneCarryPascalClique/M009.lean": "9e007310cd817d64e8a911954cb82aac79642bed0754022cf298b46f5e11b5e8",
+    "ExactOneCarryPascalClique/M010.lean": "55fbc35f5455db5101db8d0b24fda7d516dbe7b9346e25067bf068e15ad23c20",
+    "ExactOneCarryPascalClique/M011.lean": "d5ed82144d84f50b2f52795659a8459e21716d43c564bb799f572da09201126d",
+    "ExactOneCarryPascalClique/Main.lean": "0ae1c20d36c75bba0008ed9f43e4d8a2461480992fb347891875c316674c9895",
+    "ExactOneCarryPascalClique/Sanity.lean": "8a8344c402ff3ab74311bfd07eac764afbbf9b1a5b01484a05c613d3ca1c8273",
+    "ExactOneCarryPascalClique/Verify.lean": "43e4f4fdf6c61b3eab5152a56d9bf518966855ce87421f9150110171f0297086"
+  },
+  "inputs_sha256": {
+    "ExactOneCarryPascalClique/Verify.lean": "43e4f4fdf6c61b3eab5152a56d9bf518966855ce87421f9150110171f0297086",
+    "ExactOneCarryPascalClique.lean": "b022b30f218fd737ac0d67acd83bace5f9ad7fbaf28b4476b72f1620a4b3e46c",
+    "ExactOneCarryPascalClique/Defs.lean": "bb30034f67e88f735e6afb2a133256871b42890c509151cf93aefe308a6e7e9f",
+    "ExactOneCarryPascalClique/M001.lean": "537ff6d301d91a5baf91ab8bccb409e2ab28431656134c243203443ec39514e8",
+    "ExactOneCarryPascalClique/M002.lean": "4ec5e00d3f2a7329d8c41b79f7f6d97cca237a75cb7803b56447498ac69bb34b",
+    "ExactOneCarryPascalClique/M003.lean": "add9d721b203b7bd8cdf7efe9635980c4a43802b2e6b9092a17780d8326f0241",
+    "ExactOneCarryPascalClique/M004.lean": "079ca5c2fc741314712aed335ce81f79c64304d10bf1a1598878517e9d8d78c5",
+    "ExactOneCarryPascalClique/M005.lean": "bf7728994204a4797b82abd805730c20ba10efc635d2fbbf75208815209676c8",
+    "ExactOneCarryPascalClique/M006.lean": "17f3f7085b47e7838f7fad82756776b9f61bf3e4d712a0cad1d0e3ba44ef40a8",
+    "ExactOneCarryPascalClique/M007.lean": "ae958863e7d8b2c1f7974365e8eeaa309625599fc36a3d14f908aa93cd471741",
+    "ExactOneCarryPascalClique/M008.lean": "ad10f6055adb486d9f8b86346a1d8b49173ff69a1540d923669b09018cdd4bb7",
+    "ExactOneCarryPascalClique/M009.lean": "9e007310cd817d64e8a911954cb82aac79642bed0754022cf298b46f5e11b5e8",
+    "ExactOneCarryPascalClique/M010.lean": "55fbc35f5455db5101db8d0b24fda7d516dbe7b9346e25067bf068e15ad23c20",
+    "ExactOneCarryPascalClique/M011.lean": "d5ed82144d84f50b2f52795659a8459e21716d43c564bb799f572da09201126d",
+    "ExactOneCarryPascalClique/Main.lean": "0ae1c20d36c75bba0008ed9f43e4d8a2461480992fb347891875c316674c9895",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "577e5b046e52876971ae593afb80b21dc0df28f455a15e5320b76c62ffac90e1"
+  },
+  "per_file_code_signatures": {
+    "ExactOneCarryPascalClique.lean": {
+      "code_sha256": "068b53f62b7e513733ca931fa188dd69f38707e8ee0952aed68e6145dc541521",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/Defs.lean": {
+      "code_sha256": "b69a972f5abba8dea711cfee74072748a5a83376f2b257b560c1f9a7baf37659",
+      "code_lines": 13,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/M001.lean": {
+      "code_sha256": "bbdbe3d1ec39642cfe34b6ea562eb564b2a1e42a824a5e5b359f18187456d023",
+      "code_lines": 50,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/M002.lean": {
+      "code_sha256": "13f896ecbe0fa48d247612f6d2c2e84918dd1bad6403fc9275ed2a27c4b778f1",
+      "code_lines": 83,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/M003.lean": {
+      "code_sha256": "cf30d3eaa6555c8ae6e81b35816e6e6ddd1a7ee395472b4032b9e7e96ed010fb",
+      "code_lines": 161,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/M004.lean": {
+      "code_sha256": "2e554519da0b7e2b2de99307ab2784272e9ef84e0ed87ecfa15020d7059462c9",
+      "code_lines": 74,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/M005.lean": {
+      "code_sha256": "7ab379b7606c2ed95e47ba2fae4024af221f997a774914c17db4035f57097af2",
+      "code_lines": 76,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/M006.lean": {
+      "code_sha256": "e9d560a68d0fdfbbf766200958a31009e37bd7e11cc471f2cbcedc42bcc4b29d",
+      "code_lines": 427,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          180,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          253,
+          false,
+          "decl_doc"
+        ],
+        [
+          417,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/M007.lean": {
+      "code_sha256": "4ab3bb7d462a4c7193e0730ea3d3883151000a06eb191fb6d7c90a466125a37c",
+      "code_lines": 31,
+      "doc_slots": [
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/M008.lean": {
+      "code_sha256": "a6147c7f62a98acf5b150273bb9051b39feec2c88f1811550a134e8a6192734a",
+      "code_lines": 174,
+      "doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/M009.lean": {
+      "code_sha256": "788ea44869d8686e5c940202f9dcd059129d0bc69ef1c91cfbada7b5e0e4c174",
+      "code_lines": 360,
+      "doc_slots": [
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          352,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/M010.lean": {
+      "code_sha256": "42bad924813cf0d8e253e1a894cc4c8dfe66e38360886975f0c00e11f41c0ff6",
+      "code_lines": 168,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/M011.lean": {
+      "code_sha256": "7f7f41037d615c30e8e5b98f439dca0810e8cdc775158312da6b88fb42f58be7",
+      "code_lines": 175,
+      "doc_slots": [
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/Main.lean": {
+      "code_sha256": "220b13162b87d1473d7aa78df246e9d6699f62a9edb06076c95ee1c4f3e228db",
+      "code_lines": 704,
+      "doc_slots": [
+        [
+          22,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          309,
+          false,
+          "decl_doc"
+        ],
+        [
+          315,
+          false,
+          "decl_doc"
+        ],
+        [
+          322,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          354,
+          false,
+          "decl_doc"
+        ],
+        [
+          381,
+          false,
+          "decl_doc"
+        ],
+        [
+          384,
+          false,
+          "decl_doc"
+        ],
+        [
+          389,
+          false,
+          "decl_doc"
+        ],
+        [
+          399,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ],
+        [
+          579,
+          false,
+          "mod_doc"
+        ],
+        [
+          588,
+          false,
+          "decl_doc"
+        ],
+        [
+          589,
+          false,
+          "decl_doc"
+        ],
+        [
+          590,
+          false,
+          "decl_doc"
+        ],
+        [
+          592,
+          false,
+          "decl_doc"
+        ],
+        [
+          594,
+          false,
+          "decl_doc"
+        ],
+        [
+          603,
+          false,
+          "decl_doc"
+        ],
+        [
+          606,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          619,
+          false,
+          "decl_doc"
+        ],
+        [
+          626,
+          false,
+          "decl_doc"
+        ],
+        [
+          691,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/Sanity.lean": {
+      "code_sha256": "fc1606afdb8b8c5958da73bdcc10e43494442f3f82b03ca8085ec12046e7d596",
+      "code_lines": 30,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ExactOneCarryPascalClique/Verify.lean": {
+      "code_sha256": "19d5bd23f62b7a82bba8b3a37325ec825fffcf5492c64b5a53f9ba03351b3945",
+      "code_lines": 16,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "577e5b046e52876971ae593afb80b21dc0df28f455a15e5320b76c62ffac90e1",
+    "lakefile.toml": "ed3d87608a35f20e564266498378449352dd1f6b6d036b8a8559873efe003235"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "ExactOneCarryPascalClique.Sanity.sharpness_top_digit_family_nonvacuous",
+      "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_neg",
+      "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_neg",
+      "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_pos",
+      "ExactOneCarryPascalClique.Sanity.exact_one_carry_pascal_clique_bound_nonvacuous",
+      "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_pos"
+    ],
+    "nonvacuous_witnesses": 2,
+    "positive_tests": 2,
+    "negative_tests": 2,
+    "errors": []
+  },
+  "declarations_verified": 7,
+  "axioms_stdout_sha256": "d77689388feb52c7124059680647a0aa86181ad11c37f8c88ac5b4320a9b4dca",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "ExactOneCarryPascalClique.ExactPrimePowerDvd": "Nat → Nat → Prop",
+      "ExactOneCarryPascalClique.IsExactOnePascalClique": "Nat → Nat → Finset Nat → Prop",
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "∀ (p k : Nat),   Nat.Prime p →     Odd p →       instLENat.le 1 k →         ∀ (A : Finset Nat),           ExactOneCarryPascalClique.IsExactOnePascalClique p k A →             instLENat.le A.card               (instHAdd.hAdd                 (instHMul.hMul (instHDiv.hDiv (instHSub.hSub p 1) 2)                   (instHPow.hPow (instHDiv.hDiv (instHAdd.hAdd p 1) 2) (instHSub.hSub k 1)))                 1)",
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": "∀ (p k : Nat),   Nat.Prime p →     Odd p →       instLENat.le 1 k →         Exists fun A =>           And             (Eq A.card               (instHAdd.hAdd                 (instHMul.hMul (instHDiv.hDiv (instHSub.hSub p 1) 2)                   (instHPow.hPow (instHDiv.hDiv (instHAdd.hAdd p 1) 2) (instHSub.hSub k 1)))                 1))             (ExactOneCarryPascalClique.IsExactOnePascalClique p k A)",
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "And   (Eq     (Finset.instInsert.insert 10         (Finset.instInsert.insert 11           (Finset.instInsert.insert 14 (Finset.instInsert.insert 18 (Finset.instSingleton.singleton 21))))).card     5)   (And     (ExactOneCarryPascalClique.IsExactOnePascalClique 3 3       (Finset.instInsert.insert 10         (Finset.instInsert.insert 11           (Finset.instInsert.insert 14 (Finset.instInsert.insert 18 (Finset.instSingleton.singleton 21))))))     (Eq       (Finset.filter (fun x => instLTNat.lt x 18)           (Finset.instInsert.insert 10             (Finset.instInsert.insert 11               (Finset.instInsert.insert 14 (Finset.instInsert.insert 18 (Finset.instSingleton.singleton 21)))))).card       3))",
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "And   (ExactOneCarryPascalClique.IsExactOnePascalClique 2 3     (Finset.instInsert.insert 4 (Finset.instInsert.insert 5 (Finset.instSingleton.singleton 6))))   (instLTNat.lt     (instHAdd.hAdd       (instHMul.hMul (instHDiv.hDiv (instHSub.hSub 2 1) 2)         (instHPow.hPow (instHDiv.hDiv (instHAdd.hAdd 2 1) 2) (instHSub.hSub 3 1)))       1)     (Finset.instInsert.insert 4 (Finset.instInsert.insert 5 (Finset.instSingleton.singleton 6))).card)",
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "Not   (ExactOneCarryPascalClique.IsExactOnePascalClique 9 1     (Finset.instInsert.insert 4       (Finset.instInsert.insert 5         (Finset.instInsert.insert 6 (Finset.instInsert.insert 7 (Finset.instSingleton.singleton 8))))))"
+    },
+    "trusted_definition_surface": [],
+    "custom_definition_count": 0,
+    "spec_comparator_checked": 7,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "∀ (p k : ℕ), Nat.Prime p → Odd p → 1 ≤ k → ∀ (A : Finset ℕ), ExactOneCarryPascalClique.IsExactOnePascalClique p k A → A.card ≤ (p - 1) / 2 * ((p + 1) / 2) ^ (k - 1) + 1",
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": "∀ (p k : ℕ), Nat.Prime p → Odd p → 1 ≤ k → ∃ (A : Finset ℕ), A.card = (p - 1) / 2 * ((p + 1) / 2) ^ (k - 1) + 1 ∧ ExactOneCarryPascalClique.IsExactOnePascalClique p k A",
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "{10, 11, 14, 18, 21}.card = 5 ∧ ExactOneCarryPascalClique.IsExactOnePascalClique 3 3 {10, 11, 14, 18, 21} ∧ {x ∈ {10, 11, 14, 18, 21} | x < 18}.card = 3",
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "ExactOneCarryPascalClique.IsExactOnePascalClique 2 3 {4, 5, 6} ∧ (2 - 1) / 2 * ((2 + 1) / 2) ^ (3 - 1) + 1 < {4, 5, 6}.card",
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "¬ExactOneCarryPascalClique.IsExactOnePascalClique 9 1 {4, 5, 6, 7, 8}"
+    },
+    "statement_sha256": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "2003c053ca398207647194d05f702fefd3c8ea474e63ae15330bee2ac1201f45",
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": "22f5ed7f07ca97f311ca7de3110a131fb835b1251ef89d7af5d9e3ace5d3c2f0",
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "0d02f852364a19c0ae602c8d0064fbb1feab3813a6986bd469412ea96f6668b2",
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "f3463d02ed4b1d3654027f308b7f800a4d3de90627679346378a76862c5d0766",
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "bf404e29ad2fc4c91105048196dc46c4fc05727d8d74c656ac169069e7fe4c08"
+    },
+    "binders": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": 7,
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": 5,
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": 0,
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": 0,
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": 0
+    },
+    "witness_coverage": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "required",
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": "required",
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "inapplicable",
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "inapplicable",
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "inapplicable"
+    },
+    "nonvacuity": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k) (A : Finset ℕ) (_ : ExactOneCarryPascalClique.IsExactOnePascalClique p k A), True",
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k), True",
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "True",
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "True",
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "True"
+    },
+    "witnesses": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": [
+        "ExactOneCarryPascalClique.Sanity.exact_one_carry_pascal_clique_bound_nonvacuous"
+      ],
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": [],
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": [],
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": [],
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": [
+        "ExactOneCarryPascalClique.Sanity.sharpness_top_digit_family_nonvacuous"
+      ]
+    },
+    "surface": [
+      "ExactOneCarryPascalClique.IsExactOnePascalClique",
+      "ExactOneCarryPascalClique.ExactPrimePowerDvd"
+    ],
+    "domain_model_surface": [
+      "ExactOneCarryPascalClique.IsExactOnePascalClique",
+      "ExactOneCarryPascalClique.ExactPrimePowerDvd"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ExactOneCarryPascalClique.Sanity.sharpness_top_digit_family_nonvacuous",
+        "statement": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ExactOneCarryPascalClique.ExactPrimePowerDvd"
+        ],
+        "name": "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_neg",
+        "statement": "¬ExactOneCarryPascalClique.ExactPrimePowerDvd 3 9"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ExactOneCarryPascalClique.IsExactOnePascalClique"
+        ],
+        "name": "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_neg",
+        "statement": "¬ExactOneCarryPascalClique.IsExactOnePascalClique 3 1 {0, 1}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ExactOneCarryPascalClique.IsExactOnePascalClique"
+        ],
+        "name": "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_pos",
+        "statement": "ExactOneCarryPascalClique.IsExactOnePascalClique 3 1 {1, 2}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ExactOneCarryPascalClique.IsExactOnePascalClique"
+        ],
+        "name": "ExactOneCarryPascalClique.Sanity.exact_one_carry_pascal_clique_bound_nonvacuous",
+        "statement": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k) (A : Finset ℕ) (_ : ExactOneCarryPascalClique.IsExactOnePascalClique p k A), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ExactOneCarryPascalClique.ExactPrimePowerDvd"
+        ],
+        "name": "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_pos",
+        "statement": "ExactOneCarryPascalClique.ExactPrimePowerDvd 3 6"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_pos",
+        "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_pos"
+      ],
+      "negative": [
+        "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_neg",
+        "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_neg"
+      ]
+    }
+  }
+}

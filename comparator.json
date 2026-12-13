@@ -7,5 +7,11 @@
     "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3",
     "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
     "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
   ]
 }

@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "ExactOneCarryPascalClique",
   "spec_module": "Challenge",
-  "sources_sha256": "1955b24d3d4a373d146af120c6f48ad0d94be0e7cd5842e040b0e1f130fc4c3a",
+  "sources_sha256": "049d8f8cbc0e0d273582dd545ae5757e00ce157ff604bb65f8684413fcb478ad",
   "verdict": "PASS",
   "blocking_reds": 0,
   "scope": {
@@ -11,7 +11,7 @@
     "claims_external_compute_scale": 0,
     "lean_files": 18,
     "sanity_public_theorems": 6,
-    "summary": "All 5 main and abstract claims match exactly. Verify.lean has 7 explicitly queried specification declarations (2 specification definitions and 5 compared theorems). The 18-file count describes the full project. M001–M011 expose additional public helpers outside the direct queries. This review compares statements in the supplied files without replaying the full build."
+    "summary": "All 5 of 5 main and 5 of 5 abstract claims match. Verify.lean has 7 explicitly queried specification declarations, comprising 2 definitions and 5 compared theorems. The 18-file project count includes M001 through M011, whose additional public helpers are outside the direct query list. Sanity.lean supplies four definition tests and two premise witnesses."
   },
   "external_hypotheses": [],
   "claims": [
@@ -75,37 +75,37 @@
     {
       "kind": "division_operator",
       "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
-      "justification": "For odd p = 2h + 1 the natural quotients of p − 1 and p + 1 by 2 are exactly h and h + 1. The upper bound loses no fraction.",
+      "justification": "The upper bound uses natural division by 2. For odd p = 2h + 1 the two quotients are exactly h and h + 1.",
       "blocking": false
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
-      "justification": "Primality and oddness give p ≥ 3, and 1 ≤ k is explicit. Neither p − 1 nor k − 1 underflows. At k = 1 the exponent is zero.",
+      "justification": "Primality and oddness give p ≥ 3, and 1 ≤ k is explicit. Both p − 1 and k − 1 are ordinary differences, with exponent zero at k = 1.",
       "blocking": false
     },
     {
       "kind": "division_operator",
       "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
-      "justification": "At p = 2 natural division gives 1 / 2 = 0 and 3 / 2 = 1. The displayed expression is 0 · 1² + 1 = 1, as required for 1 < 3.",
+      "justification": "The closed expression uses floor division in ℕ. The quotients 1/2 and 3/2 evaluate to 0 and 1, so the claimed comparison is 1 < 3.",
       "blocking": false
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
-      "justification": "The natural differences 2 − 1 = 1 and 3 − 1 = 2 both agree with integer subtraction. The zero factor comes from division.",
+      "justification": "The two subtractions are 2 − 1 = 1 and 3 − 1 = 2. Neither underflows. The zero factor comes from division.",
       "blocking": false
     },
     {
       "kind": "division_operator",
       "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
-      "justification": "Oddness makes both numerators even. Writing p = 2h + 1 gives exactly h(h + 1)^(k − 1) + 1 as the required cardinality.",
+      "justification": "Oddness gives even numerators p − 1 and p + 1. Division in the exact cardinality therefore loses no remainder and gives the size used by the proof.",
       "blocking": false
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
-      "justification": "Here p ≥ 3 and k ≥ 1 exclude negative differences. At k = 1 the exponent k − 1 is zero and the required size is (p − 1) / 2 + 1.",
+      "justification": "Since p ≥ 3 and k ≥ 1, neither subtraction underflows. With k = 1 the exponent is zero and the construction has one anchor and (p − 1)/2 other elements.",
       "blocking": false
     }
   ],
@@ -113,22 +113,22 @@
     {
       "decl": "ExactOneCarryPascalClique.ExactPrimePowerDvd",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger §1, ExactPrimePowerDvd. Exact divisibility p ∣ m ∧ ¬ (p² ∣ m) in ℕ.",
+      "canonical_reference": "The informal claim ledger §1, ExactPrimePowerDvd (p ∣ m ∧ ¬ (p² ∣ m))",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
       "fidelity": "exact",
-      "notes": "Both divisibility tests use the same p and m. No primality assumption is built in. For p = 9 the excluded divisor is 81. The predicate fails for p = 0, p = 1 or m = 0."
+      "notes": "Natural divisibility and square exclusion apply to the same m for arbitrary p. Only for prime p is a prime valuation interpretation needed. The tests accept (3,6) and reject (3,9)."
     },
     {
       "decl": "ExactOneCarryPascalClique.IsExactOnePascalClique",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger §1, IsExactOnePascalClique. Finite subsets of [0,p^k) with exact divisibility of C(a+b,a) for each distinct pair.",
+      "canonical_reference": "The informal claim ledger §1, IsExactOnePascalClique (finite subsets of [0,p^k) with exact divisibility on distinct pairs)",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
       "fidelity": "exact",
-      "notes": "Finset ℕ counts distinct values and allows zero. The strict upper bound applies to every member. Both orders of each unequal pair are tested. Empty sets and in-range singletons qualify. No bound is imposed on the sum."
+      "notes": "Finset ℕ excludes duplicate members. Every member is strictly below p^k. Both orders of each unequal pair use Nat.choose (a+b) a. No prime, parity, size or self-pair constraint is added. The tests at (3,1) accept {1,2} and reject {0,1}."
     }
   ]
 }

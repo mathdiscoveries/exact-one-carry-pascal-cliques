@@ -12,12 +12,12 @@
     },
     {
       "path": "Challenge.lean",
-      "source_sha256": "d63abd4446834b4d6c34560019ed067f05792d523a6e9da4bcb2ecf214acab2b",
-      "source_lines": 79,
-      "reader_sha256": "d63abd4446834b4d6c34560019ed067f05792d523a6e9da4bcb2ecf214acab2b",
-      "reader_lines": 79,
+      "source_sha256": "f8dc90a071df7d0ee9f225727c01a6379c256670879d65680b34f56d5075a65c",
+      "source_lines": 80,
+      "reader_sha256": "f8dc90a071df7d0ee9f225727c01a6379c256670879d65680b34f56d5075a65c",
+      "reader_lines": 80,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "c56ff31555a8f41f3b95b97b22004b86ed61e85d7c0cfd9bc99a11b59e3a3b37",
+      "dossier_sha256": "d63abd4446834b4d6c34560019ed067f05792d523a6e9da4bcb2ecf214acab2b",
       "dossier_code_sha256": "c51f94ee7e019d84a4b647d702a48f9732d86cdef304ad2d86cee4c92fd5126e",
       "dossier_doc_slots": [
         [
@@ -60,6 +60,10 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "d63abd4446834b4d6c34560019ed067f05792d523a6e9da4bcb2ecf214acab2b",
+        "c56ff31555a8f41f3b95b97b22004b86ed61e85d7c0cfd9bc99a11b59e3a3b37"
       ]
     },
     {
@@ -96,12 +100,12 @@
     },
     {
       "path": "ExactOneCarryPascalClique/Main.lean",
-      "source_sha256": "0bf63deeda63ae27d937cae0a579a0e64cf89ea61e1ef7f2c64334dfae395a16",
+      "source_sha256": "8f226f324ed99801db236b59f6c4afa98d50974bca4ca8a958aff7474ee5b051",
       "source_lines": 839,
-      "reader_sha256": "0bf63deeda63ae27d937cae0a579a0e64cf89ea61e1ef7f2c64334dfae395a16",
+      "reader_sha256": "8f226f324ed99801db236b59f6c4afa98d50974bca4ca8a958aff7474ee5b051",
       "reader_lines": 839,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "0ae1c20d36c75bba0008ed9f43e4d8a2461480992fb347891875c316674c9895",
+      "dossier_sha256": "0bf63deeda63ae27d937cae0a579a0e64cf89ea61e1ef7f2c64334dfae395a16",
       "dossier_code_sha256": "220b13162b87d1473d7aa78df246e9d6699f62a9edb06076c95ee1c4f3e228db",
       "dossier_doc_slots": [
         [
@@ -234,6 +238,10 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "0bf63deeda63ae27d937cae0a579a0e64cf89ea61e1ef7f2c64334dfae395a16",
+        "0ae1c20d36c75bba0008ed9f43e4d8a2461480992fb347891875c316674c9895"
       ]
     },
     {
@@ -255,25 +263,25 @@
     },
     {
       "path": "ExactOneCarryPascalClique/fidelity.json",
-      "source_sha256": "2b2185d873f81a428095259671140e7f03371599ba25479d45fa8988b0989fca",
+      "source_sha256": "7808f4d811df2a29f54f1a756cb0ff0ff521f3e1d722ce6d62b5e952472bc997",
       "source_lines": 181,
-      "reader_sha256": "f6014690c6e1b398ae6bb11fa73ecf3c14ff9733e7b2724c826b61c8cbe9685b",
+      "reader_sha256": "0e8cc5bde979645770f7a4e171b9084c4597727ebab95d705945f5b6c68d0b58",
       "reader_lines": 134,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "ExactOneCarryPascalClique/receipt.json",
-      "source_sha256": "c9df773a67656efb8596dac46f754915816c6fdbca48f87576e46e11fac383ef",
+      "source_sha256": "00de023df43d17f1faccdb786d980fb46eb59e83348e8787833ad0e53bbf782e",
       "source_lines": 1182,
-      "reader_sha256": "9e706ef87e457085313ca8cfb2e22e5183bad4e8d3d045c2349cd481561bfcb1",
+      "reader_sha256": "1c5f342574ce361676dbab729b958b3842611a15a674a5896d06397b693c0f05",
       "reader_lines": 1078,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "0613015d52632cc2d74f7a171c7da70799ceac0c025a01c538428d1d2b41344f",
+      "source_sha256": "5910a6ed710dca03173e3410580f84f6eb3367f8257f3c69765d931152f0aac4",
       "source_lines": 40,
-      "reader_sha256": "558deb0635cdca2c8f0e5996e479fb1db485066b0c4d820d58b51c1e7d2ae684",
+      "reader_sha256": "2331ab4af004661a48aa4804cf22d6a75bbd485be54a03293f922520131cc1f7",
       "reader_lines": 42,
       "summary": "reader checksum note added"
     },

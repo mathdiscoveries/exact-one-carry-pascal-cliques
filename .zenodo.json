@@ -8,7 +8,7 @@
     }
   ],
   "license": "Apache-2.0",
-  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving the sharp exponential bound |A| <= ((p - 1)/2) * ((p + 1)/2)^(k - 1) + 1 for every odd prime p and k >= 1 over subsets A of {0, ..., p^k - 1} whose distinct pairs satisfy p || C(a + b, a) (exact base-p carry count 1), together with universal sharpness, the (3, 3) mixed non-top-carry extremizer, even-prime p = 2 breakdown, and composite m = 9 breakdown. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving the sharp exponential bound |A| <= ((p - 1)/2) * ((p + 1)/2)^(k - 1) + 1 for every odd prime p and k >= 1 over subsets A of {0, ..., p^k - 1} whose distinct pairs satisfy p || C(a + b, a) (exact base-p carry count 1), together with universal exact attainment, the (3, 3) mixed non-top-carry extremizer, even-prime p = 2 violation of the formula, and failure of the displayed top-digit construction {4, 5, 6, 7, 8} at composite modulus m = 9, k = 1. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "keywords": [
     "Lean 4",
     "Mathlib",

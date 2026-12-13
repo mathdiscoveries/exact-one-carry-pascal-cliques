@@ -353,8 +353,8 @@ theorem necessity_even_prime_p2_exceeds_formula :
   intro a ha b hb hne
   fin_cases ha <;> fin_cases hb <;> simp_all [ExactPrimePowerDvd] <;> decide
 
-/-- Necessity of primality (`0 sorry`): for odd composite `m = 9` and `k = 1`, the standard
-top-digit family `{4, 5, 6, 7, 8}` fails `9 ‖ C(a + b, a)` (specifically `9 ∤ C(10, 4) = 210`). -/
+/-- Failure of the displayed top-digit construction at composite modulus `m = 9`, `k = 1`:
+`{4, 5, 6, 7, 8}` fails `IsExactOnePascalClique 9 1` (specifically `9 ∤ C(10, 4) = 210`). -/
 theorem necessity_composite_m9_breaks_top_digit_family :
     ¬ IsExactOnePascalClique 9 1 {4, 5, 6, 7, 8} := by
   intro h

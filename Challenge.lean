@@ -70,8 +70,9 @@ theorem necessity_even_prime_p2_exceeds_formula :
       ((2 - 1) / 2) * ((2 + 1) / 2) ^ (3 - 1) + 1 < ({4, 5, 6} : Finset ℕ).card := by
   sorry
 
-/-- Necessity of primality: for odd composite `m = 9` and `k = 1`, `{4, 5, 6, 7, 8}` fails to be
-an exact-1 Pascal clique. -/
+/-- Failure of the top-digit construction at composite modulus `m = 9`, `k = 1`:
+`{4, 5, 6, 7, 8}` fails `IsExactOnePascalClique 9 1` (leaving open whether another
+family attains the bound formula at composite moduli). -/
 theorem necessity_composite_m9_breaks_top_digit_family :
     ¬ IsExactOnePascalClique 9 1 {4, 5, 6, 7, 8} := by
   sorry

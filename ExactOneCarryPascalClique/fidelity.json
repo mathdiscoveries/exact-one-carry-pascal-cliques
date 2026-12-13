@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "ExactOneCarryPascalClique",
   "spec_module": "Challenge",
-  "sources_sha256": "8165a7afe8c3664b78f4847aec2298ae2a47f99347204476140e68929215a9cc",
+  "sources_sha256": "84caccfb8b803e1e9bde97013dad565b3e3a918565a7360c5ada070693cf3326",
   "verdict": "PASS",
   "scope": {
     "claims_total": 5,
@@ -124,5 +124,6 @@
       "fidelity": "exact",
       "notes": "A Finset ℕ counts each member once. The range a < p^k is imposed on every member, with both orders of each distinct pair tested using Nat.choose (a + b) a. No bound on the sum, diagonal condition, primality, parity, positive k or lower size cutoff is added. The empty set qualifies and singletons require the range. Sanity accepts {1, 2} and rejects {0, 1} for (3, 1)."
     }
-  ]
+  ],
+  "shipped_source_files": 16
 }

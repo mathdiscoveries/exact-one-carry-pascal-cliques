@@ -454,13 +454,11 @@ private lemma zk_self_compatible_one (p : ℕ) (hodd : Odd p) (T : Finset ℕ)
     T.card ≤ (p - 1) / 2 :=
   ExactOneCarryPascalClique.Mod.M011.ExactOneCarryPascalClique.CloseHelper.zk_self_compatible_one' p hodd T hT hself
 
-/-- Self-compatible bound, inductive step `m → m + 1` (the H-part is the open work).
--- Proof idea: split `T` by last digit `u`. For `u ≤ h`, the truncation `t / p` is again
--- self-compatible (digit-shift `zk_carryCount_shift`) and fibers have size `≤ h + 1`.
--- For `u > h`, the digit-0 carry forces `2 (t / p) + 1` carry-free; charge these against
--- lost L-fiber slots.
--- Strictly easier than target because: the bound at `m` is given and every element is
--- self-compatible, which pins the carry structure. -/
+/-- Self-compatible bound, high-digit inductive step `m → m + 1`:
+splits `T` by least significant base-`p` digit `u`, applies the digit-shift
+recurrence on low-digit fibers (`u ≤ (p - 1) / 2`), and discharges the
+high-digit (`u > (p - 1) / 2`) cross-fiber charging argument via `M007.lean`
+and `M006.lean`. -/
 private lemma zk_self_compatible_step_high (p m : ℕ) (hp : p.Prime) (hodd : Odd p) (hm : 1 ≤ m)
     (ih : ∀ T : Finset ℕ, IsExactOnePascalClique p m T →
       (∀ t ∈ T, carryCount p (m + 1) t t = 1) →
@@ -821,7 +819,7 @@ private lemma zk_step_high (p k : ℕ) (hp : p.Prime) (hodd : Odd p) (hk : 1 ≤
       rw [zk_noCarry_of_lowDigits hph k a b (hlow a ha) (hlow b hb)] at h1
       exact absurd h1 (by norm_num)
 
-/-- **Main Open Conjecture (`ZK01`):** For every odd prime `p` and every `k ≥ 1`, every subset
+/-- **Main Theorem:** For every odd prime `p` and every `k ≥ 1`, every subset
 `A ⊆ {0, 1, …, p^k - 1}` such that `p ∣ C(a + b, a)` and `¬ (p^2 ∣ C(a + b, a))` for all distinct
 `a, b ∈ A` satisfies `|A| ≤ ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1`. -/
 theorem exact_one_carry_pascal_clique_bound (p k : ℕ) (hp : p.Prime) (hodd : Odd p)

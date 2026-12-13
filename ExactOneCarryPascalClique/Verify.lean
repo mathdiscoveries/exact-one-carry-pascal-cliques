@@ -10,9 +10,12 @@ public import ExactOneCarryPascalClique
 /-!
 # Implementation Axiom Audit for `ExactOneCarryPascalClique`
 
-Audits all 7 public declarations across `ExactOneCarryPascalClique.Defs` (2 definitions)
-and `ExactOneCarryPascalClique.Main` (5 compared theorems declared in `Challenge.lean`)
-via `#check` and `#print axioms`.
+Audits the 7 top-level specification declarations — the 2 specification definitions
+in `ExactOneCarryPascalClique.Defs` (`ExactPrimePowerDvd`, `IsExactOnePascalClique`)
+and the 5 compared theorems in `ExactOneCarryPascalClique.Main` declared in
+`Challenge.lean` — via `#check` and `#print axioms`. Internal helper modules and
+definitions (`M001`–`M011`, e.g. `carryCount`, `bigDigits`) are verified transitively
+through the axioms of the 5 compared theorems rather than queried individually.
 Generated and checked by AI systems.
 -/
 

@@ -5,7 +5,7 @@ Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 - **Author / Maintainer:** Tyler B. Hughes
 - **Companion page:** https://mathdiscoveries.org/results/exact-one-carry-pascal-cliques
 - **Toolchain:** `leanprover/lean4:v4.35.0` (Mathlib `v4.35.0`)
-- **Coverage:** **5 of 5 (100%)** compared theorems (**5 of 5** main results, **5 of 5** abstract claims), `7` audited public API declarations in `ExactOneCarryPascalClique/Verify.lean`, `6` public kernel-checked tests and hypothesis-satisfiability witnesses in `ExactOneCarryPascalClique/Sanity.lean`, `0` `sorry` outside `Challenge.lean`, `0` `native_decide`, standard Lean axioms `{propext, Classical.choice, Quot.sound}` only.
+- **Coverage:** **5 of 5 (100%)** compared theorems (**5 of 5** main results, **5 of 5** abstract claims), `7` axiom-audited specification declarations (`2` specification definitions + `5` compared theorems) in `ExactOneCarryPascalClique/Verify.lean`, `6` public kernel-checked tests and hypothesis-satisfiability witnesses in `ExactOneCarryPascalClique/Sanity.lean`, `0` `sorry` outside `Challenge.lean`, `0` `native_decide`, standard Lean axioms `{propext, Classical.choice, Quot.sound}` only.
 - **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 
 ## Structure
@@ -15,7 +15,7 @@ Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 - `ExactOneCarryPascalClique/Defs.lean`: Tactic-free public definitions matching `Challenge.lean` verbatim.
 - `ExactOneCarryPascalClique/M001.lean`–`M011.lean` and `Main.lean`: Pure-kernel proofs of all `5` compared theorems (Kummer carry characterization, least-significant-digit fiber folding, self-compatible clique bound, pairwise carry-in-free digit folding, extremal rigidity witnesses, cross-fiber shrinkage, universal top-digit sharpness, mixed `(3, 3)` extremizer, `p = 2` breakdown, and `m = 9` breakdown).
 - `ExactOneCarryPascalClique/Sanity.lean`: Affirmative and negative tests for both public definitions and hypothesis-satisfiability witnesses for both binder-bearing compared theorems.
-- `ExactOneCarryPascalClique/Verify.lean`: `#check` and `#print axioms` audit across all `7` public API declarations.
+- `ExactOneCarryPascalClique/Verify.lean`: `#check` and `#print axioms` audit on the `7` top-level specification declarations (`2` specification definitions and `5` compared theorems; internal helper declarations in `M001`–`M011` are covered transitively via the axioms of the `5` compared theorems).
 
 ## Building Locally
 

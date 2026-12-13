@@ -11,34 +11,225 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "ExactOneCarryPascalClique/M001.lean",
+      "source_sha256": "e07101400d687da81989c112716a51cce20a35e27e0c046cca8c706a53d3e3ff",
+      "source_lines": 81,
+      "reader_sha256": "e07101400d687da81989c112716a51cce20a35e27e0c046cca8c706a53d3e3ff",
+      "reader_lines": 81,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "537ff6d301d91a5baf91ab8bccb409e2ab28431656134c243203443ec39514e8",
+      "dossier_code_sha256": "bbdbe3d1ec39642cfe34b6ea562eb564b2a1e42a824a5e5b359f18187456d023",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ExactOneCarryPascalClique/Main.lean",
+      "source_sha256": "eb0f5241314b0b8e0b8ecf2877a1bcdefe359438c4ac4af0bc0626643e43ea09",
+      "source_lines": 839,
+      "reader_sha256": "eb0f5241314b0b8e0b8ecf2877a1bcdefe359438c4ac4af0bc0626643e43ea09",
+      "reader_lines": 839,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "0ae1c20d36c75bba0008ed9f43e4d8a2461480992fb347891875c316674c9895",
+      "dossier_code_sha256": "220b13162b87d1473d7aa78df246e9d6699f62a9edb06076c95ee1c4f3e228db",
+      "dossier_doc_slots": [
+        [
+          22,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          309,
+          false,
+          "decl_doc"
+        ],
+        [
+          315,
+          false,
+          "decl_doc"
+        ],
+        [
+          322,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          354,
+          false,
+          "decl_doc"
+        ],
+        [
+          381,
+          false,
+          "decl_doc"
+        ],
+        [
+          384,
+          false,
+          "decl_doc"
+        ],
+        [
+          389,
+          false,
+          "decl_doc"
+        ],
+        [
+          399,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ],
+        [
+          579,
+          false,
+          "mod_doc"
+        ],
+        [
+          588,
+          false,
+          "decl_doc"
+        ],
+        [
+          589,
+          false,
+          "decl_doc"
+        ],
+        [
+          590,
+          false,
+          "decl_doc"
+        ],
+        [
+          592,
+          false,
+          "decl_doc"
+        ],
+        [
+          594,
+          false,
+          "decl_doc"
+        ],
+        [
+          603,
+          false,
+          "decl_doc"
+        ],
+        [
+          606,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          619,
+          false,
+          "decl_doc"
+        ],
+        [
+          626,
+          false,
+          "decl_doc"
+        ],
+        [
+          691,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ExactOneCarryPascalClique/Verify.lean",
+      "source_sha256": "67d684c10d14c9559ee8fae01f801c4a501c70c5ece2048f91f22d113a2d9bb1",
+      "source_lines": 36,
+      "reader_sha256": "67d684c10d14c9559ee8fae01f801c4a501c70c5ece2048f91f22d113a2d9bb1",
+      "reader_lines": 36,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "43e4f4fdf6c61b3eab5152a56d9bf518966855ce87421f9150110171f0297086",
+      "dossier_code_sha256": "19d5bd23f62b7a82bba8b3a37325ec825fffcf5492c64b5a53f9ba03351b3945",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "ExactOneCarryPascalClique/fidelity.json",
       "source_sha256": "5cf5f6896f72cc7fdb8aae2e93ec3625e4cef0481b93b49447fae47b02a3318e",
       "source_lines": 170,
-      "reader_sha256": "e584a7083ae97d4f35cd12bcc1a71c96a4b43155f51ab1b8efd7b58a0067ac22",
-      "reader_lines": 128,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "942f554befc246ca7d3cf180c8d4db05e2663016caa8f681f8f366db5eef228b",
+      "reader_lines": 129,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "ExactOneCarryPascalClique/receipt.json",
-      "source_sha256": "44a3583b612bbd2af3c220ca5743f22a186ed5f809d6b8bb583d24147cd2cf8e",
-      "source_lines": 1167,
-      "reader_sha256": "52a18dbd884596241f7c271eb3d9f3a33a95486e64e7cec148c115dfa98eefc5",
+      "source_sha256": "efd69f74488e4faab96b1f4cd400a45b169d1a1602d5cd8a593a216daee57866",
+      "source_lines": 1179,
+      "reader_sha256": "1bd42f093adb459ccc7a07eaae6efb7b8b9905690de289f2c579d1e08ea3df13",
       "reader_lines": 1078,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "481b160d67e958128c1058f95949b9c08f42f14cee21977bfff7e8cfe805ba86",
+      "source_sha256": "3e5ac7486075250874b04d4f53e3a9d9e8709934f5979478163fe85b3955c018",
       "source_lines": 40,
-      "reader_sha256": "cb59b2366248ef071fbe5c8d4fec2c83f4e94ea15c2d9e413fe51753f2694449",
+      "reader_sha256": "c5347a68f5a57148b042b23834fadb0df6bb0aff80787beb0026f4dce65bb501",
       "reader_lines": 42,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "c5b02b4ee7bc61970019769246ae0e2718f2a5e84747d1da6cd03951f530dabd",
+      "source_sha256": "f371c83277b11f2f882cf49bdb68ced1be7742e9917335ceae1c4f8bfbae15c5",
       "source_lines": 178,
-      "reader_sha256": "688aa9264313821f19963d4e0b87000e382da17739810c872736f6169b950acf",
+      "reader_sha256": "4381c350cb0ce8118111c098855df1f8f4c0b8b0a0db2d8ce2486e70d27993d2",
       "reader_lines": 178,
       "summary": "standalone reader metadata export"
     }

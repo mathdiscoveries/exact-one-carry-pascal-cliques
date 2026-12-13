@@ -18,10 +18,15 @@ namespace ExactOneCarryPascalClique.Mod.M001
 open _root_.ExactOneCarryPascalClique
 
 /-!
-# Carry-count reformulation (Kummer) for ZK01
+# Carry-count reformulation (Kummer's theorem)
 
-`ExactPrimePowerDvd p (choose (a+b) a)` is equivalent to "exactly one carry", where the
-carries are counted by the level-indexed filter used in Mathlib's `factorization_choose'`.
+For a **prime** base `p` (`hp : p.Prime`) and a carry-level bound `B` covering all
+relevant base-`p` carry positions (`hB : Nat.log p (a + b) < B`),
+`ExactPrimePowerDvd p (choose (a+b) a)` is equivalent to having `carryCount p B a b = 1`,
+where carries are counted over `i ∈ Finset.Ico 1 B` as in Mathlib's `factorization_choose'`.
+Both hypotheses are essential: for composite bases `m` (such as `m = 9` with `a = 4, b = 6`),
+having one base-`m` carry does not imply `m ∣ choose (a + b) a`, and truncating `B`
+below `Nat.log p (a + b) + 1` omits higher carry levels.
 -/
 
 namespace ExactOneCarryPascalClique
@@ -37,7 +42,8 @@ lemma carryCount_comm (p B a b : ℕ) : carryCount p B a b = carryCount p B b a 
   intro i _
   rw [add_comm]
 
-/-- Kummer: `p ‖ C(a+b, a)` iff exactly one carry. -/
+/-- Kummer's theorem for prime `p` (`hp : p.Prime`) and carry-level bound
+`hB : Nat.log p (a + b) < B`: `p ‖ C(a + b, a)` iff `carryCount p B a b = 1`. -/
 theorem exactPrimePowerDvd_choose_iff {p a b B : ℕ} (hp : p.Prime)
     (hB : Nat.log p (a + b) < B) :
     ExactPrimePowerDvd p ((a + b).choose a) ↔ carryCount p B a b = 1 := by

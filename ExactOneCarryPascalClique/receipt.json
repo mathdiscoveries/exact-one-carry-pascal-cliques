@@ -113,11 +113,11 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "ExactOneCarryPascalClique/Sanity.lean",
   "source_files": 16,
-  "sources_sha256": "8165a7afe8c3664b78f4847aec2298ae2a47f99347204476140e68929215a9cc",
+  "sources_sha256": "84caccfb8b803e1e9bde97013dad565b3e3a918565a7360c5ada070693cf3326",
   "per_file_sha256": {
     "ExactOneCarryPascalClique.lean": "b022b30f218fd737ac0d67acd83bace5f9ad7fbaf28b4476b72f1620a4b3e46c",
     "ExactOneCarryPascalClique/Defs.lean": "bb30034f67e88f735e6afb2a133256871b42890c509151cf93aefe308a6e7e9f",
-    "ExactOneCarryPascalClique/M001.lean": "537ff6d301d91a5baf91ab8bccb409e2ab28431656134c243203443ec39514e8",
+    "ExactOneCarryPascalClique/M001.lean": "e07101400d687da81989c112716a51cce20a35e27e0c046cca8c706a53d3e3ff",
     "ExactOneCarryPascalClique/M002.lean": "4ec5e00d3f2a7329d8c41b79f7f6d97cca237a75cb7803b56447498ac69bb34b",
     "ExactOneCarryPascalClique/M003.lean": "add9d721b203b7bd8cdf7efe9635980c4a43802b2e6b9092a17780d8326f0241",
     "ExactOneCarryPascalClique/M004.lean": "079ca5c2fc741314712aed335ce81f79c64304d10bf1a1598878517e9d8d78c5",
@@ -128,15 +128,15 @@
     "ExactOneCarryPascalClique/M009.lean": "9e007310cd817d64e8a911954cb82aac79642bed0754022cf298b46f5e11b5e8",
     "ExactOneCarryPascalClique/M010.lean": "55fbc35f5455db5101db8d0b24fda7d516dbe7b9346e25067bf068e15ad23c20",
     "ExactOneCarryPascalClique/M011.lean": "d5ed82144d84f50b2f52795659a8459e21716d43c564bb799f572da09201126d",
-    "ExactOneCarryPascalClique/Main.lean": "0ae1c20d36c75bba0008ed9f43e4d8a2461480992fb347891875c316674c9895",
+    "ExactOneCarryPascalClique/Main.lean": "eb0f5241314b0b8e0b8ecf2877a1bcdefe359438c4ac4af0bc0626643e43ea09",
     "ExactOneCarryPascalClique/Sanity.lean": "8a8344c402ff3ab74311bfd07eac764afbbf9b1a5b01484a05c613d3ca1c8273",
-    "ExactOneCarryPascalClique/Verify.lean": "43e4f4fdf6c61b3eab5152a56d9bf518966855ce87421f9150110171f0297086"
+    "ExactOneCarryPascalClique/Verify.lean": "67d684c10d14c9559ee8fae01f801c4a501c70c5ece2048f91f22d113a2d9bb1"
   },
   "inputs_sha256": {
-    "ExactOneCarryPascalClique/Verify.lean": "43e4f4fdf6c61b3eab5152a56d9bf518966855ce87421f9150110171f0297086",
+    "ExactOneCarryPascalClique/Verify.lean": "67d684c10d14c9559ee8fae01f801c4a501c70c5ece2048f91f22d113a2d9bb1",
     "ExactOneCarryPascalClique.lean": "b022b30f218fd737ac0d67acd83bace5f9ad7fbaf28b4476b72f1620a4b3e46c",
     "ExactOneCarryPascalClique/Defs.lean": "bb30034f67e88f735e6afb2a133256871b42890c509151cf93aefe308a6e7e9f",
-    "ExactOneCarryPascalClique/M001.lean": "537ff6d301d91a5baf91ab8bccb409e2ab28431656134c243203443ec39514e8",
+    "ExactOneCarryPascalClique/M001.lean": "e07101400d687da81989c112716a51cce20a35e27e0c046cca8c706a53d3e3ff",
     "ExactOneCarryPascalClique/M002.lean": "4ec5e00d3f2a7329d8c41b79f7f6d97cca237a75cb7803b56447498ac69bb34b",
     "ExactOneCarryPascalClique/M003.lean": "add9d721b203b7bd8cdf7efe9635980c4a43802b2e6b9092a17780d8326f0241",
     "ExactOneCarryPascalClique/M004.lean": "079ca5c2fc741314712aed335ce81f79c64304d10bf1a1598878517e9d8d78c5",
@@ -147,7 +147,7 @@
     "ExactOneCarryPascalClique/M009.lean": "9e007310cd817d64e8a911954cb82aac79642bed0754022cf298b46f5e11b5e8",
     "ExactOneCarryPascalClique/M010.lean": "55fbc35f5455db5101db8d0b24fda7d516dbe7b9346e25067bf068e15ad23c20",
     "ExactOneCarryPascalClique/M011.lean": "d5ed82144d84f50b2f52795659a8459e21716d43c564bb799f572da09201126d",
-    "ExactOneCarryPascalClique/Main.lean": "0ae1c20d36c75bba0008ed9f43e4d8a2461480992fb347891875c316674c9895",
+    "ExactOneCarryPascalClique/Main.lean": "eb0f5241314b0b8e0b8ecf2877a1bcdefe359438c4ac4af0bc0626643e43ea09",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "577e5b046e52876971ae593afb80b21dc0df28f455a15e5320b76c62ffac90e1"
   },

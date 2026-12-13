@@ -5,7 +5,7 @@ Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 - **Author / Maintainer:** Tyler B. Hughes
 - **Companion page:** https://mathdiscoveries.org/results/exact-one-carry-pascal-cliques
 - **Toolchain:** `leanprover/lean4:v4.35.0` (Mathlib `v4.35.0`)
-- **Coverage:** **5 of 5 (100%)** compared theorems (**5 of 5** main results, **5 of 5** abstract claims), `7` axiom-audited specification declarations (`2` specification definitions + `5` compared theorems) in `ExactOneCarryPascalClique/Verify.lean`, `6` public kernel-checked tests and hypothesis-satisfiability witnesses in `ExactOneCarryPascalClique/Sanity.lean`, `0` `sorry` outside `Challenge.lean`, `0` `native_decide`, standard Lean axioms `{propext, Classical.choice, Quot.sound}` only.
+- **Coverage:** **5 of 5 (100%)** compared theorems (**5 of 5** main results, **5 of 5** abstract claims), `7` axiom-audited specification declarations (`2` specification definitions + `5` compared theorems) in `ExactOneCarryPascalClique/Verify.lean`, `6` public kernel-checked tests and hypothesis-satisfiability witnesses in `ExactOneCarryPascalClique/Sanity.lean`, `0` `sorry` outside `Challenge.lean`, `0` `native_decide`; the `7` declarations queried in `ExactOneCarryPascalClique/Verify.lean` and every declaration their proof terms reference use only the standard Lean axioms `{propext, Classical.choice, Quot.sound}` (the five `sorry` placeholders in the statement-only `Challenge.lean` introduce `sorryAx` there and are not covered by this guarantee).
 - **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 
 ## Structure

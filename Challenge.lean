@@ -11,7 +11,7 @@ public import Mathlib.Data.Nat.Choose.Basic
 public import Mathlib.Data.Nat.Prime.Defs
 
 /-!
-# Palomar Challenge: Sharp Bound for Exact-1 Prime-Power Divisibility Cliques in the 2D Pascal Array
+# Palomar Challenge: Sharp bound for sets with exactly one base-p carry in every pairwise sum (p an odd prime)
 
 Standalone Palomar Comparator specification (`comparator.json`) for
 `ExactOneCarryPascalClique`. Exposes two tactic-free public definitions

@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Sharp Bound for Exact-1 Prime-Power Divisibility Cliques in the 2D Pascal Array"
+  name: "Sharp bound for sets with exactly one base-p carry in every pairwise sum (p an odd prime)"
   description: >-
     This Lean 4 + Mathlib formalization proves 5 theorems unconditionally in pure
     kernel: for every odd prime p and integer k >= 1, every finite subset A of
@@ -25,7 +25,7 @@ classification:
   msc2020: ["05D05", "11B65", "11A63"]
 
 sources:
-  - title: "Sharp Bound for Exact-1 Prime-Power Divisibility Cliques in the 2D Pascal Array"
+  - title: "Sharp bound for sets with exactly one base-p carry in every pairwise sum (p an odd prime)"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25162313"

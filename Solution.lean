@@ -8,7 +8,7 @@ module
 public import ExactOneCarryPascalClique
 
 /-!
-# Palomar Solution: Sharp Bound for Exact-1 Prime-Power Divisibility Cliques in the 2D Pascal Array
+# Palomar Solution: Sharp bound for sets with exactly one base-p carry in every pairwise sum (p an odd prime)
 
 Re-exports the complete pure-kernel proofs of `ExactOneCarryPascalClique` matching
 all 5 compared theorems declared in `Challenge.lean` (`comparator.json`).

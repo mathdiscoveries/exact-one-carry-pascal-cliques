@@ -1,4 +1,4 @@
-# `ExactOneCarryPascalClique`: Pure-Kernel Lean 4 Formalization (Exact-1 Prime-Power Divisibility Cliques in the 2D Pascal Array)
+# `ExactOneCarryPascalClique`: Pure-Kernel Lean 4 Formalization (Sharp bound for sets with exactly one base-p carry in every pairwise sum (p an odd prime))
 
 This library is a standalone, pure-kernel Lean 4 (`v4.35.0`) formalization for `exact-one-carry-pascal-cliques`, packaged with a standalone Palomar Comparator specification (`Challenge.lean`, `Solution.lean`, `comparator.json`) and kernel-checked hypothesis-satisfiability and definition tests (`ExactOneCarryPascalClique/Sanity.lean`). `Challenge.lean` intentionally holds the `5` Palomar Comparator specification `sorry` placeholders (`5/5` total claims, `18` `.lean` files total), while `Solution.lean` and all audited implementation modules compile under default kernel limits, depend solely on Lean 4's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`), and use zero `sorry`, `admit`, custom `axiom`, `opaque`, `unsafe`, `implemented_by`, `extern`, `set_option maxHeartbeats`, `set_option maxRecDepth`, or `native_decide`.
 

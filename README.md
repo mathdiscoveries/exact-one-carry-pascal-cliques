@@ -1,4 +1,4 @@
-# Sharp Bound for Exact-1 Prime-Power Divisibility Cliques in the 2D Pascal Array
+# Sharp bound for sets with exactly one base-p carry in every pairwise sum (p an odd prime)
 
 Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 

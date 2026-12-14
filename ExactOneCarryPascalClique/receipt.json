@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "ExactOneCarryPascalClique/Verify.lean",
-  "print_axioms_statements": 7,
+  "declarations_verified": 7,
+  "axioms_stdout_sha256": "d77689388feb52c7124059680647a0aa86181ad11c37f8c88ac5b4320a9b4dca",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -108,6 +109,240 @@
       "unformalized": 0
     },
     "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "ExactOneCarryPascalClique.ExactPrimePowerDvd": "Nat → Nat → Prop",
+      "ExactOneCarryPascalClique.IsExactOnePascalClique": "Nat → Nat → Finset Nat → Prop",
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "∀ (p k : Nat),   Nat.Prime p →     Odd p →       instLENat.le 1 k →         ∀ (A : Finset Nat),           ExactOneCarryPascalClique.IsExactOnePascalClique p k A →             instLENat.le A.card               (instHAdd.hAdd                 (instHMul.hMul (instHDiv.hDiv (instHSub.hSub p 1) 2)                   (instHPow.hPow (instHDiv.hDiv (instHAdd.hAdd p 1) 2) (instHSub.hSub k 1)))                 1)",
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": "∀ (p k : Nat),   Nat.Prime p →     Odd p →       instLENat.le 1 k →         Exists fun A =>           And             (Eq A.card               (instHAdd.hAdd                 (instHMul.hMul (instHDiv.hDiv (instHSub.hSub p 1) 2)                   (instHPow.hPow (instHDiv.hDiv (instHAdd.hAdd p 1) 2) (instHSub.hSub k 1)))                 1))             (ExactOneCarryPascalClique.IsExactOnePascalClique p k A)",
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "And   (Eq     (Finset.instInsert.insert 10         (Finset.instInsert.insert 11           (Finset.instInsert.insert 14 (Finset.instInsert.insert 18 (Finset.instSingleton.singleton 21))))).card     5)   (And     (ExactOneCarryPascalClique.IsExactOnePascalClique 3 3       (Finset.instInsert.insert 10         (Finset.instInsert.insert 11           (Finset.instInsert.insert 14 (Finset.instInsert.insert 18 (Finset.instSingleton.singleton 21))))))     (Eq       (Finset.filter (fun x => instLTNat.lt x 18)           (Finset.instInsert.insert 10             (Finset.instInsert.insert 11               (Finset.instInsert.insert 14 (Finset.instInsert.insert 18 (Finset.instSingleton.singleton 21)))))).card       3))",
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "And   (ExactOneCarryPascalClique.IsExactOnePascalClique 2 3     (Finset.instInsert.insert 4 (Finset.instInsert.insert 5 (Finset.instSingleton.singleton 6))))   (instLTNat.lt     (instHAdd.hAdd       (instHMul.hMul (instHDiv.hDiv (instHSub.hSub 2 1) 2)         (instHPow.hPow (instHDiv.hDiv (instHAdd.hAdd 2 1) 2) (instHSub.hSub 3 1)))       1)     (Finset.instInsert.insert 4 (Finset.instInsert.insert 5 (Finset.instSingleton.singleton 6))).card)",
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "Not   (ExactOneCarryPascalClique.IsExactOnePascalClique 9 1     (Finset.instInsert.insert 4       (Finset.instInsert.insert 5         (Finset.instInsert.insert 6 (Finset.instInsert.insert 7 (Finset.instSingleton.singleton 8))))))"
+    },
+    "verify_axiom_queries_count": 7,
+    "trusted_definition_surface": [],
+    "custom_definition_count": 0,
+    "spec_comparator_checked": 7,
+    "spec_comparator_theorems_checked": 5,
+    "spec_comparator_definitions_checked": 2,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "∀ (p k : ℕ), Nat.Prime p → Odd p → 1 ≤ k → ∀ (A : Finset ℕ), ExactOneCarryPascalClique.IsExactOnePascalClique p k A → A.card ≤ (p - 1) / 2 * ((p + 1) / 2) ^ (k - 1) + 1",
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": "∀ (p k : ℕ), Nat.Prime p → Odd p → 1 ≤ k → ∃ (A : Finset ℕ), A.card = (p - 1) / 2 * ((p + 1) / 2) ^ (k - 1) + 1 ∧ ExactOneCarryPascalClique.IsExactOnePascalClique p k A",
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "{10, 11, 14, 18, 21}.card = 5 ∧ ExactOneCarryPascalClique.IsExactOnePascalClique 3 3 {10, 11, 14, 18, 21} ∧ {x ∈ {10, 11, 14, 18, 21} | x < 18}.card = 3",
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "ExactOneCarryPascalClique.IsExactOnePascalClique 2 3 {4, 5, 6} ∧ (2 - 1) / 2 * ((2 + 1) / 2) ^ (3 - 1) + 1 < {4, 5, 6}.card",
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "¬ExactOneCarryPascalClique.IsExactOnePascalClique 9 1 {4, 5, 6, 7, 8}"
+    },
+    "statement_sha256": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "2003c053ca398207647194d05f702fefd3c8ea474e63ae15330bee2ac1201f45",
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": "22f5ed7f07ca97f311ca7de3110a131fb835b1251ef89d7af5d9e3ace5d3c2f0",
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "0d02f852364a19c0ae602c8d0064fbb1feab3813a6986bd469412ea96f6668b2",
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "f3463d02ed4b1d3654027f308b7f800a4d3de90627679346378a76862c5d0766",
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "bf404e29ad2fc4c91105048196dc46c4fc05727d8d74c656ac169069e7fe4c08"
+    },
+    "binders": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": 7,
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": 5,
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": 0,
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": 0,
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": 0
+    },
+    "witness_coverage": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "required",
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": "required",
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "inapplicable",
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "inapplicable",
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "inapplicable"
+    },
+    "nonvacuity": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k) (A : Finset ℕ) (_ : ExactOneCarryPascalClique.IsExactOnePascalClique p k A), True",
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k), True",
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "True",
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "True",
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "True"
+    },
+    "witnesses": {
+      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": [
+        "ExactOneCarryPascalClique.Sanity.exact_one_carry_pascal_clique_bound_nonvacuous"
+      ],
+      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": [],
+      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": [],
+      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": [],
+      "ExactOneCarryPascalClique.sharpness_top_digit_family": [
+        "ExactOneCarryPascalClique.Sanity.sharpness_top_digit_family_nonvacuous"
+      ]
+    },
+    "surface": [
+      "ExactOneCarryPascalClique.IsExactOnePascalClique",
+      "ExactOneCarryPascalClique.ExactPrimePowerDvd"
+    ],
+    "domain_model_surface": [
+      "ExactOneCarryPascalClique.IsExactOnePascalClique",
+      "ExactOneCarryPascalClique.ExactPrimePowerDvd"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ExactOneCarryPascalClique.Sanity.sharpness_top_digit_family_nonvacuous",
+        "statement": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ExactOneCarryPascalClique.ExactPrimePowerDvd"
+        ],
+        "name": "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_neg",
+        "statement": "¬ExactOneCarryPascalClique.ExactPrimePowerDvd 3 9"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ExactOneCarryPascalClique.IsExactOnePascalClique"
+        ],
+        "name": "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_neg",
+        "statement": "¬ExactOneCarryPascalClique.IsExactOnePascalClique 3 1 {0, 1}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ExactOneCarryPascalClique.IsExactOnePascalClique"
+        ],
+        "name": "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_pos",
+        "statement": "ExactOneCarryPascalClique.IsExactOnePascalClique 3 1 {1, 2}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ExactOneCarryPascalClique.IsExactOnePascalClique"
+        ],
+        "name": "ExactOneCarryPascalClique.Sanity.exact_one_carry_pascal_clique_bound_nonvacuous",
+        "statement": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k) (A : Finset ℕ) (_ : ExactOneCarryPascalClique.IsExactOnePascalClique p k A), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ExactOneCarryPascalClique.ExactPrimePowerDvd"
+        ],
+        "name": "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_pos",
+        "statement": "ExactOneCarryPascalClique.ExactPrimePowerDvd 3 6"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_pos",
+        "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_pos"
+      ],
+      "negative": [
+        "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_neg",
+        "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_neg"
+      ]
+    }
   },
   "target": "ExactOneCarryPascalClique",
   "spec_file": "Challenge.lean",
@@ -842,237 +1077,5 @@
     "negative_tests": 2,
     "errors": []
   },
-  "declarations_verified": 7,
-  "axioms_stdout_sha256": "d77689388feb52c7124059680647a0aa86181ad11c37f8c88ac5b4320a9b4dca",
-  "kernel_audit": {
-    "ok": true,
-    "theorem_types": {
-      "ExactOneCarryPascalClique.ExactPrimePowerDvd": "Nat → Nat → Prop",
-      "ExactOneCarryPascalClique.IsExactOnePascalClique": "Nat → Nat → Finset Nat → Prop",
-      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "∀ (p k : Nat),   Nat.Prime p →     Odd p →       instLENat.le 1 k →         ∀ (A : Finset Nat),           ExactOneCarryPascalClique.IsExactOnePascalClique p k A →             instLENat.le A.card               (instHAdd.hAdd                 (instHMul.hMul (instHDiv.hDiv (instHSub.hSub p 1) 2)                   (instHPow.hPow (instHDiv.hDiv (instHAdd.hAdd p 1) 2) (instHSub.hSub k 1)))                 1)",
-      "ExactOneCarryPascalClique.sharpness_top_digit_family": "∀ (p k : Nat),   Nat.Prime p →     Odd p →       instLENat.le 1 k →         Exists fun A =>           And             (Eq A.card               (instHAdd.hAdd                 (instHMul.hMul (instHDiv.hDiv (instHSub.hSub p 1) 2)                   (instHPow.hPow (instHDiv.hDiv (instHAdd.hAdd p 1) 2) (instHSub.hSub k 1)))                 1))             (ExactOneCarryPascalClique.IsExactOnePascalClique p k A)",
-      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "And   (Eq     (Finset.instInsert.insert 10         (Finset.instInsert.insert 11           (Finset.instInsert.insert 14 (Finset.instInsert.insert 18 (Finset.instSingleton.singleton 21))))).card     5)   (And     (ExactOneCarryPascalClique.IsExactOnePascalClique 3 3       (Finset.instInsert.insert 10         (Finset.instInsert.insert 11           (Finset.instInsert.insert 14 (Finset.instInsert.insert 18 (Finset.instSingleton.singleton 21))))))     (Eq       (Finset.filter (fun x => instLTNat.lt x 18)           (Finset.instInsert.insert 10             (Finset.instInsert.insert 11               (Finset.instInsert.insert 14 (Finset.instInsert.insert 18 (Finset.instSingleton.singleton 21)))))).card       3))",
-      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "And   (ExactOneCarryPascalClique.IsExactOnePascalClique 2 3     (Finset.instInsert.insert 4 (Finset.instInsert.insert 5 (Finset.instSingleton.singleton 6))))   (instLTNat.lt     (instHAdd.hAdd       (instHMul.hMul (instHDiv.hDiv (instHSub.hSub 2 1) 2)         (instHPow.hPow (instHDiv.hDiv (instHAdd.hAdd 2 1) 2) (instHSub.hSub 3 1)))       1)     (Finset.instInsert.insert 4 (Finset.instInsert.insert 5 (Finset.instSingleton.singleton 6))).card)",
-      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "Not   (ExactOneCarryPascalClique.IsExactOnePascalClique 9 1     (Finset.instInsert.insert 4       (Finset.instInsert.insert 5         (Finset.instInsert.insert 6 (Finset.instInsert.insert 7 (Finset.instSingleton.singleton 8))))))"
-    },
-    "trusted_definition_surface": [],
-    "custom_definition_count": 0,
-    "spec_comparator_checked": 7,
-    "spec_mismatches": []
-  },
-  "kernel_fidelity": {
-    "ok": true,
-    "errors": [],
-    "spec_module": "Challenge",
-    "statements": {
-      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "∀ (p k : ℕ), Nat.Prime p → Odd p → 1 ≤ k → ∀ (A : Finset ℕ), ExactOneCarryPascalClique.IsExactOnePascalClique p k A → A.card ≤ (p - 1) / 2 * ((p + 1) / 2) ^ (k - 1) + 1",
-      "ExactOneCarryPascalClique.sharpness_top_digit_family": "∀ (p k : ℕ), Nat.Prime p → Odd p → 1 ≤ k → ∃ (A : Finset ℕ), A.card = (p - 1) / 2 * ((p + 1) / 2) ^ (k - 1) + 1 ∧ ExactOneCarryPascalClique.IsExactOnePascalClique p k A",
-      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "{10, 11, 14, 18, 21}.card = 5 ∧ ExactOneCarryPascalClique.IsExactOnePascalClique 3 3 {10, 11, 14, 18, 21} ∧ {x ∈ {10, 11, 14, 18, 21} | x < 18}.card = 3",
-      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "ExactOneCarryPascalClique.IsExactOnePascalClique 2 3 {4, 5, 6} ∧ (2 - 1) / 2 * ((2 + 1) / 2) ^ (3 - 1) + 1 < {4, 5, 6}.card",
-      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "¬ExactOneCarryPascalClique.IsExactOnePascalClique 9 1 {4, 5, 6, 7, 8}"
-    },
-    "statement_sha256": {
-      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "2003c053ca398207647194d05f702fefd3c8ea474e63ae15330bee2ac1201f45",
-      "ExactOneCarryPascalClique.sharpness_top_digit_family": "22f5ed7f07ca97f311ca7de3110a131fb835b1251ef89d7af5d9e3ace5d3c2f0",
-      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "0d02f852364a19c0ae602c8d0064fbb1feab3813a6986bd469412ea96f6668b2",
-      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "f3463d02ed4b1d3654027f308b7f800a4d3de90627679346378a76862c5d0766",
-      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "bf404e29ad2fc4c91105048196dc46c4fc05727d8d74c656ac169069e7fe4c08"
-    },
-    "binders": {
-      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": 7,
-      "ExactOneCarryPascalClique.sharpness_top_digit_family": 5,
-      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": 0,
-      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": 0,
-      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": 0
-    },
-    "witness_coverage": {
-      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "required",
-      "ExactOneCarryPascalClique.sharpness_top_digit_family": "required",
-      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "inapplicable",
-      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "inapplicable",
-      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "inapplicable"
-    },
-    "nonvacuity": {
-      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k) (A : Finset ℕ) (_ : ExactOneCarryPascalClique.IsExactOnePascalClique p k A), True",
-      "ExactOneCarryPascalClique.sharpness_top_digit_family": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k), True",
-      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": "True",
-      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": "True",
-      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": "True"
-    },
-    "witnesses": {
-      "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound": [
-        "ExactOneCarryPascalClique.Sanity.exact_one_carry_pascal_clique_bound_nonvacuous"
-      ],
-      "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family": [],
-      "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula": [],
-      "ExactOneCarryPascalClique.obstruction_non_top_carry_p3_k3": [],
-      "ExactOneCarryPascalClique.sharpness_top_digit_family": [
-        "ExactOneCarryPascalClique.Sanity.sharpness_top_digit_family_nonvacuous"
-      ]
-    },
-    "surface": [
-      "ExactOneCarryPascalClique.IsExactOnePascalClique",
-      "ExactOneCarryPascalClique.ExactPrimePowerDvd"
-    ],
-    "domain_model_surface": [
-      "ExactOneCarryPascalClique.IsExactOnePascalClique",
-      "ExactOneCarryPascalClique.ExactPrimePowerDvd"
-    ],
-    "footguns": [
-      {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
-        "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
-        "details": [
-          "HDiv.hDiv",
-          "HDiv.hDiv at Nat"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "Challenge",
-        "line": null,
-        "kind": "nat_truncating_sub",
-        "declaration": "ExactOneCarryPascalClique.exact_one_carry_pascal_clique_bound",
-        "details": [
-          "HSub.hSub at Nat"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
-        "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
-        "details": [
-          "HDiv.hDiv",
-          "HDiv.hDiv at Nat"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "Challenge",
-        "line": null,
-        "kind": "nat_truncating_sub",
-        "declaration": "ExactOneCarryPascalClique.necessity_even_prime_p2_exceeds_formula",
-        "details": [
-          "HSub.hSub at Nat"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
-        "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
-        "details": [
-          "HDiv.hDiv",
-          "HDiv.hDiv at Nat"
-        ],
-        "source": "kernel"
-      },
-      {
-        "file": "Challenge",
-        "line": null,
-        "kind": "nat_truncating_sub",
-        "declaration": "ExactOneCarryPascalClique.sharpness_top_digit_family",
-        "details": [
-          "HSub.hSub at Nat"
-        ],
-        "source": "kernel"
-      }
-    ],
-    "orphan_instances": [],
-    "sanity_theorems": [
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [],
-        "name": "ExactOneCarryPascalClique.Sanity.sharpness_top_digit_family_nonvacuous",
-        "statement": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k), True"
-      },
-      {
-        "axioms": [
-          "propext"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "ExactOneCarryPascalClique.ExactPrimePowerDvd"
-        ],
-        "name": "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_neg",
-        "statement": "¬ExactOneCarryPascalClique.ExactPrimePowerDvd 3 9"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "negative",
-        "constants": [
-          "ExactOneCarryPascalClique.IsExactOnePascalClique"
-        ],
-        "name": "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_neg",
-        "statement": "¬ExactOneCarryPascalClique.IsExactOnePascalClique 3 1 {0, 1}"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "ExactOneCarryPascalClique.IsExactOnePascalClique"
-        ],
-        "name": "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_pos",
-        "statement": "ExactOneCarryPascalClique.IsExactOnePascalClique 3 1 {1, 2}"
-      },
-      {
-        "axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "ExactOneCarryPascalClique.IsExactOnePascalClique"
-        ],
-        "name": "ExactOneCarryPascalClique.Sanity.exact_one_carry_pascal_clique_bound_nonvacuous",
-        "statement": "∃ (p : ℕ) (k : ℕ) (_ : Nat.Prime p) (_ : Odd p) (_ : 1 ≤ k) (A : Finset ℕ) (_ : ExactOneCarryPascalClique.IsExactOnePascalClique p k A), True"
-      },
-      {
-        "axioms": [
-          "propext"
-        ],
-        "bad_axioms": [],
-        "class": "affirmative",
-        "constants": [
-          "ExactOneCarryPascalClique.ExactPrimePowerDvd"
-        ],
-        "name": "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_pos",
-        "statement": "ExactOneCarryPascalClique.ExactPrimePowerDvd 3 6"
-      }
-    ],
-    "definition_tests": {
-      "affirmative": [
-        "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_pos",
-        "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_pos"
-      ],
-      "negative": [
-        "ExactOneCarryPascalClique.Sanity.exactPrimePowerDvd_neg",
-        "ExactOneCarryPascalClique.Sanity.isExactOnePascalClique_neg"
-      ]
-    }
-  }
+  "axioms_out": "ExactOneCarryPascalClique/axioms.out"
 }

@@ -8,7 +8,7 @@
     }
   ],
   "license": "Apache-2.0",
-  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving the sharp exponential bound |A| <= ((p - 1)/2) * ((p + 1)/2)^(k - 1) + 1 for every odd prime p and k >= 1 over subsets A of {0, ..., p^k - 1} whose distinct pairs satisfy p || C(a + b, a) (exact base-p carry count 1), together with universal exact attainment, the (3, 3) mixed non-top-carry extremizer, even-prime p = 2 violation of the formula, and failure of the displayed top-digit construction {4, 5, 6, 7, 8} at composite modulus m = 9, k = 1. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving the sharp exponential bound |A| <= ((p - 1)/2) * ((p + 1)/2)^(k - 1) + 1 for every odd prime p and k >= 1 over subsets A of {0, ..., p^k - 1} whose distinct pairs satisfy p || C(a + b, a) (exact base-p carry count 1), together with universal exact attainment, the (3, 3) mixed non-top-carry extremizer, even-prime p = 2 violation of the formula, and divergence of the divisibility and carry formulations at composite modulus m = 9, k = 1, where {4, 5, 6, 7, 8} still has one base-9 carry per pair but fails the divisibility predicate 9 || C(a + b, a) (since 9 does not divide C(10, 4) = 210). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "keywords": [
     "Lean 4",
     "Mathlib",
@@ -20,11 +20,6 @@
     "Palomar Registry"
   ],
   "related_identifiers": [
-    {
-      "identifier": "https://doi.org/10.5281/zenodo.25162313",
-      "relation": "isSupplementTo",
-      "resource_type": "publication-preprint"
-    },
     {
       "identifier": "https://mathdiscoveries.org/results/exact-one-carry-pascal-cliques",
       "relation": "isSupplementTo",

@@ -7,6 +7,6 @@ This library is a standalone, pure-kernel Lean 4 (`v4.35.0`) formalization for `
 - Universal exact attainment for every odd prime `p` and `k ≥ 1` (`sharpness_top_digit_family`, proved via the top-digit carry family construction).
 - Mixed non-top-carry extremizer `{10, 11, 14, 18, 21}` at `(p, k) = (3, 3)` (`obstruction_non_top_carry_p3_k3`).
 - Even-prime breakdown `{4, 5, 6}` at `p = 2, k = 3` (`necessity_even_prime_p2_exceeds_formula`).
-- Failure of the displayed top-digit construction `{4, 5, 6, 7, 8}` at composite modulus `m = 9`, `k = 1` (`necessity_composite_m9_breaks_top_digit_family`).
+- Composite-modulus divergence at `m = 9`, `k = 1` (`necessity_composite_m9_breaks_top_digit_family`): `{4, 5, 6, 7, 8}` still has one base-9 carry per pair but fails the divisibility predicate `IsExactOnePascalClique 9 1` (`9 || C(a + b, a)`, since `9 ∤ C(10, 4) = 210`), showing that Kummer's carry characterization and the divisibility formulation diverge at composite moduli.
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.

@@ -1,0 +1,183 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "top_digit_family_sharpness",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_bk_maxima_p3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_bk_maxima_higher_primes",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mixed_extremizer_p3_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "even_prime_p2_k3_exceeds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "composite_m9_k1_fails",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "compared_theorems": {
+      "auxiliary": false,
+      "key": "compared_theorems",
+      "note": "Compared pure-kernel Lean 4 theorems in ExactOneCarryPascalClique",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "composite_m9_witness_size": {
+      "auxiliary": false,
+      "key": "composite_m9_witness_size",
+      "note": "Cardinality of failing composite-modulus set {4, 5, 6, 7, 8}",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "even_prime_nat_formula": {
+      "auxiliary": false,
+      "key": "even_prime_nat_formula",
+      "note": "Nat evaluation of odd-prime formula at (2, 3)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "even_prime_real_formula": {
+      "auxiliary": false,
+      "key": "even_prime_real_formula",
+      "note": "Real-valued formula evaluation at (2, 3): (1/2)*(3/2)^2 + 1",
+      "ratio": null,
+      "raw": "2.125",
+      "tex": "2.125",
+      "word": null
+    },
+    "even_prime_witness_size": {
+      "auxiliary": false,
+      "key": "even_prime_witness_size",
+      "note": "Cardinality of even-prime counterexample {4, 5, 6} at (2, 3)",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "exact_max_11_2": {
+      "auxiliary": false,
+      "key": "exact_max_11_2",
+      "note": "Exact max exact-1 Pascal clique size for (p, k) = (11, 2)",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "exact_max_3_1": {
+      "auxiliary": false,
+      "key": "exact_max_3_1",
+      "note": "Exact max exact-1 Pascal clique size for (p, k) = (3, 1)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "exact_max_3_2": {
+      "auxiliary": false,
+      "key": "exact_max_3_2",
+      "note": "Exact max exact-1 Pascal clique size for (p, k) = (3, 2)",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "exact_max_3_3": {
+      "auxiliary": false,
+      "key": "exact_max_3_3",
+      "note": "Exact max exact-1 Pascal clique size for (p, k) = (3, 3)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "exact_max_3_4": {
+      "auxiliary": false,
+      "key": "exact_max_3_4",
+      "note": "Exact max exact-1 Pascal clique size for (p, k) = (3, 4)",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "exact_max_5_2": {
+      "auxiliary": false,
+      "key": "exact_max_5_2",
+      "note": "Exact max exact-1 Pascal clique size for (p, k) = (5, 2)",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "exact_max_5_3": {
+      "auxiliary": false,
+      "key": "exact_max_5_3",
+      "note": "Exact max exact-1 Pascal clique size for (p, k) = (5, 3)",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "exact_max_7_2": {
+      "auxiliary": false,
+      "key": "exact_max_7_2",
+      "note": "Exact max exact-1 Pascal clique size for (p, k) = (7, 2)",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "mixed_extremizer_below_18": {
+      "auxiliary": false,
+      "key": "mixed_extremizer_below_18",
+      "note": "Count of elements < 18 in {10, 11, 14, 18, 21}",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "mixed_extremizer_size": {
+      "auxiliary": false,
+      "key": "mixed_extremizer_size",
+      "note": "Cardinality of non-top-carry mixed extremizer at (3, 3)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "sharpness_instances_checked": {
+      "auxiliary": false,
+      "key": "sharpness_instances_checked",
+      "note": "Explicit (p, k) sharpness pairs verified",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    }
+  }
+}

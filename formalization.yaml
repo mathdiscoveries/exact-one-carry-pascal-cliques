@@ -118,6 +118,18 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "arXiv:2601.07421 (2026). Contextual background on factorial divisibility (unrelated to pairwise exact-1 carry cliques)."
+  - title: "Riordan graphs I: Structural properties"
+    authors:
+      - "Gi-Sang Cheon"
+      - "Ji-Hwan Jung"
+      - "Sergey Kitaev"
+      - "Seyed Ahmad Mojallal"
+    id: "arXiv:1710.04604"
+    type: paper
+    location: "https://arxiv.org/abs/1710.04604"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 

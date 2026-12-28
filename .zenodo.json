@@ -39,6 +39,11 @@
       "identifier": "https://arxiv.org/abs/2601.07421",
       "relation": "references",
       "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0019-3577(96)85084-1",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ]
 }

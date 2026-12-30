@@ -1,6 +1,6 @@
 {
   "upload_type": "software",
-  "title": "Sharp bound for sets with exactly one base-p carry in every pairwise sum (p an odd prime)",
+  "title": "Sharp bound for exactly-one-carry sets in odd prime base p",
   "creators": [
     {
       "name": "Hughes, Tyler B.",
@@ -44,6 +44,36 @@
       "identifier": "https://doi.org/10.1016/0019-3577(96)85084-1",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://zbmath.org/0882.05009",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://zbmath.org/1563.11077",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://zbmath.org/?q=Granville+Arithmetic+properties+of+binomial+coefficients",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://zbmath.org/1542.05004",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://zbmath.org/1256.11003",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1710.04604",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ]
 }

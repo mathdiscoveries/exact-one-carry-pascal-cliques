@@ -1,4 +1,4 @@
-# Sharp bound for sets with exactly one base-p carry in every pairwise sum (p an odd prime)
+# Sharp bound for exactly-one-carry sets in odd prime base p
 
 Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 
@@ -40,4 +40,4 @@ Related background works logged in the companion archive (https://mathdiscoverie
 - **Nat Sothanaphan (2026),** *Resolution of Erdős Problem #728: a writeup of Aristotle's Lean proof* (`arXiv:2601.07421`) — Contextual background on factorial divisibility.
 - Gi-Sang Cheon, Ji-Hwan Jung, Sergey Kitaev, Seyed Ahmad Mojallal, "Riordan graphs I: Structural properties" ([arXiv:1710.04604](https://arxiv.org/abs/1710.04604)).
 
-Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.

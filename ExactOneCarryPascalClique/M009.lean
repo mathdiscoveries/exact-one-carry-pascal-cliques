@@ -26,19 +26,25 @@ namespace ExactOneCarryPascalClique.Mod.M009
 open _root_.ExactOneCarryPascalClique
 
 /-!
-# remaining leaves of `zk_step_high` (fiber folding)
+# Quotient bound and numeric count for `zk_step_high` (fiber folding)
 
-Closes (S5a) `zk_lohi_lt`, (S5b) `zk_lohi_ge`, (S6a) `zk_fiber_sum_strict`,
-(S8) `zk_hiQuot_card_le`, (S9a) `zk_carryIn_zero_left`, (S9b) `zk_carryIn_self_of_bigDigit`
-and (S10) `zk_fold_count` of `Main.lean`.  Statements are the Main
-statements with `loFib` / `hiFib` unfolded (definitionally equal), so
-`exact FiberFold.<name> ...` closes each leaf.
+`zk_step_high` in `Main.lean` uses (S8) `zk_hiQuot_card_le` and (S10) `zk_fold_count`.
+`M011` uses (S8), (S9a) `zk_carryIn_zero_left` and (S9b) `zk_carryIn_self_of_bigDigit` for the
+equality witness (S9).
+
+The proof of the main theorem does not use (S5a) `zk_lohi_lt`, (S5b) `zk_lohi_ge` and
+(S6a) `zk_fiber_sum_strict`.  Its sharpened count comes from `M010.zk_cross_fiber_shrunk`: the
+low fiber over `q` and any high fiber together have at most `h` elements when two truncations of
+elements with last digit `> h` exist, one equal to `0` and one `q'` with `carriesIn(q, q') ≥ 1`.
+That theorem applies the shift identities itself and counts last digits with
+`M010.fiber_sum_inner`.
 
 (S8) is proved by last-digit folding: in a pairwise carry-free set the last digits of
 distinct elements sum to `< p`, so the classes `{0}, {v, p - v}` (`1 ≤ v ≤ h`) each meet the
 set in elements with distinct truncations; induction on the length gives `(h + 1)^n`.  With
 carry-in one the last digits of distinct elements sum to `≤ 2h - 1`: at most one has digit
-`h`, and the remaining classes `{v, 2h - v}` (`v < h`) give `h (h + 1)^n`.
+`h`, and the remaining classes `{v, 2h - v}` (`v < h`) give `h (h + 1)^n`, so there are at most
+`h (h + 1)^n + 1` elements in all.
 -/
 
 namespace FiberFold

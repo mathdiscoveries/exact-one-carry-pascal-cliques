@@ -12,8 +12,8 @@ project:
     every odd prime p and k >= 1; a 5-element mixed non-top-carry extremizer
     {10, 11, 14, 18, 21} at (p, k) = (3, 3); breakdown for p = 2, k = 3 via
     {4, 5, 6}; and divergence at composite m = 9, k = 1, where {4, 5, 6, 7, 8}
-    still has one base-9 carry per pair but fails 9 || C(a + b, a) (9 does not
-    divide C(10, 4) = 210), showing Kummer's carry characterization diverges
+    still has one base-9 carry per pair (checked by hand, not in Lean) but fails
+    9 || C(a + b, a) (9 does not divide C(10, 4) = 210), showing Kummer's carry characterization diverges
     from the divisibility formulation at composite moduli.
     https://mathdiscoveries.org/results/exact-one-carry-pascal-cliques
   authors:
@@ -35,7 +35,16 @@ sources:
     location: "https://mathdiscoveries.org/results/exact-one-carry-pascal-cliques"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion catalog record (https://mathdiscoveries.org/results/exact-one-carry-pascal-cliques). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion catalog record (https://mathdiscoveries.org/results/exact-one-carry-pascal-cliques). Its sharp upper bound, for every odd prime p and every k >= 1, is C01 (exact_one_carry_pascal_clique_bound), and its universal attainment of that bound, for the same p and k, is C02 (sharpness_top_digit_family). It also presents all three examples: the size-5 set {10, 11, 14, 18, 21} at (p, k) = (3, 3) is C03 (obstruction_non_top_carry_p3_k3), the set {4, 5, 6} at (2, 3) is C04 (necessity_even_prime_p2_exceeds_formula), and the failure of {4, 5, 6, 7, 8} at modulus 9 with k = 1 is C05 (necessity_composite_m9_breaks_top_digit_family). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Über die Ergänzungssätze zu den allgemeinen Reciprocitätsgesetzen"
+    authors:
+      - "Ernst Eduard Kummer"
+    id: "https://doi.org/10.1515/crll.1852.44.93"
+    type: paper
+    location: "https://doi.org/10.1515/crll.1852.44.93"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "J. Reine Angew. Math. 44 (1852), 93-146. Kummer's theorem: for a prime p, the exponent of p in C(a + b, a) is the number of carries when a and b are added in base p. Both principal proofs use it in the form Mathlib proves. For C01 (exact_one_carry_pascal_clique_bound), exactPrimePowerDvd_choose_iff in M001.lean uses Nat.factorization_choose' to turn p || C(a + b, a) into exactly one carry. For C02 (sharpness_top_digit_family), exactPrimePowerDvd_of_top_carry in Main.lean uses Nat.Prime.emultiplicity_choose' to get p || C(a + b, a) from the single carry at the top digit. The bound on the size of a set and its attainment are not in Kummer's paper. The passage with the theorem was read in the original, in the scan of the Göttinger Digitalisierungszentrum; the rest of the paper was not read."
   - title: "Asymptotic prime-power divisibility of binomial, generalized binomial, and multinomial coefficients"
     authors:
       - "John M. Holte"
@@ -129,7 +138,7 @@ sources:
     location: "https://arxiv.org/abs/1710.04604"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch."
+    note: "Contextual background on clique numbers of a modulo-2 relative of the graph here. At n >= 1 vertices, the io-decomposable Riordan graphs of Bell type have clique number ceil(log_2 n) + 1. That is a different graph, defined modulo 2, and a different count from the one here. (the theorem was read, not the whole paper)."
 
 related_formalizations: []
 
@@ -151,7 +160,7 @@ automation:
         hardware: "cloud and local machines"
       prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks on Solution.lean and the library) performed local mechanical proof checking. Classical historical background includes E. E. Kummer (1852). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks on Solution.lean and the library) performed local mechanical proof checking. The proofs of C01 and C02 use the carry theorem of E. E. Kummer (1852) through Mathlib. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "All 5 of 5 compared theorems (5 of 5 main results, 5 of 5 abstract claims) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims."
@@ -189,4 +198,4 @@ alignment:
       lean: "ExactOneCarryPascalClique.necessity_composite_m9_breaks_top_digit_family"
       module: "Challenge"
       status: proved
-      note: "Composite-modulus divergence: at m = 9, k = 1, {4, 5, 6, 7, 8} still has one base-9 carry per pair but fails the divisibility predicate IsExactOnePascalClique 9 1 (since 9 does not divide C(10, 4) = 210), showing that Kummer's carry characterization and the divisibility formulation diverge at composite moduli."
+      note: "Composite-modulus divergence: at m = 9, k = 1, {4, 5, 6, 7, 8} still has one base-9 carry per pair (checked by hand, not part of the Lean statement) but fails the divisibility predicate IsExactOnePascalClique 9 1 (since 9 does not divide C(10, 4) = 210), showing that Kummer's carry characterization and the divisibility formulation diverge at composite moduli."

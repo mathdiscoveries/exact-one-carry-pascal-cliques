@@ -22,19 +22,23 @@ namespace ExactOneCarryPascalClique.Mod.M005
 open _root_.ExactOneCarryPascalClique
 
 /-!
-# Leaf B1 `zk_hiBox_card`
+# Carry-in-free box bound `zk_hiBox_card`
 
-The carry-in-free box `hiBox p m = {q < p^m : carries(q + q + 1) = 0}` has at most
-`h (h + 1)^(m - 1)` elements (`p = 2h + 1`).  Induction on `m`, peeling the top digit:
+For an odd prime `p = 2h + 1` and `m ≥ 1`, the carry-in-free box
+`hiBox p m = {q < p^m : carries(q + q + 1) = 0}`, with carries counted at levels `1, …, m`, has
+at most `h (h + 1)^(m - 1)` elements.  Induction on `m`, peeling the top digit:
 `q ↦ (q % p^m, q / p^m)` injects `hiBox p (m + 1)` into `hiBox p m ×ˢ range (h + 1)`.
-`hiBox` is defined verbatim as in `Main.lean`.
+
+The proof of the main theorem does not use this module. The count it needs, for an arbitrary
+finite set of such numbers, is `M006.card_noCarryIn_le`.
 -/
 
 namespace HiBoxCard
 
 open ExactOneCarryPascalClique.Mod.M004.CarryInShift (carryCountIn)
 
-/-- Carry-in-free box (same body as `Main.hiBox`). -/
+/-- Carry-in-free box: the `q < p ^ m` for which `q + q + 1` has no carry at levels
+`1 ≤ i ≤ m`. -/
 def hiBox (p m : ℕ) : Finset ℕ :=
   (Finset.range (p ^ m)).filter fun q => carryCountIn p (m + 1) q q = 0
 

@@ -25,17 +25,24 @@ namespace ExactOneCarryPascalClique.Mod.M008
 open _root_.ExactOneCarryPascalClique
 
 /-!
-# digit-shift leaves of `zk_step_high` (least-significant-digit fiber folding)
+# Digit lemmas for `zk_step_high` (least-significant-digit fiber folding)
 
-Closes the leaves (S2) `zk_Qlo_clique`, (S3) `zk_T_selfcompat`, (S4) `zk_Qhi_pairwise`,
-(S5) `zk_cross_fiber_sum`, (S7) `zk_noCarry_of_lowDigits` and (S11) `zk_hiFib_card_le` of
-`Main.lean`.  The statements are the Main statements with the local
-definitions unfolded:
+`zk_step_high` in `Main.lean` uses (S2) `zk_Qlo_clique`, (S3) `zk_T_selfcompat`,
+(S4) `zk_Qhi_pairwise`, (S5) `zk_cross_fiber_sum`, (S7) `zk_noCarry_of_lowDigits` and
+(S11) `zk_hiFib_card_le`.  Where the definitions of `Main.lean` occur, they are unfolded here:
 * `loPart p h A = A.filter (fun a => a % p ≤ h)`, `hiPart p h A = A.filter (fun a => ¬ a % p ≤ h)`;
 * `loFib p h A q = (loPart p h A).filter (fun a => a / p = q)`, similarly `hiFib`.
-They are definitionally equal to the Main forms, so `exact HighStepLeaf.<name> ...` closes
-each leaf.  Every proof writes `a = p (a / p) + a % p` and applies the ledger shift identities
-`M003.carryCount_shift` (last digits do not carry) / `M006.carryCount_shift_carry` (they carry).
+
+The proofs use three kinds of argument:
+* (S2), (S3), (S4) and (S5) write `a = p (a / p) + a % p` and apply a shift identity:
+  `M003.carryCount_shift` where the last digits do not carry (S2, S3, S5), and
+  `M006.carryCount_shift_carry` where they carry (S4, S5).  (S5) then counts last digits with
+  `M006.fiber_sum`.
+* (S7) uses no shift identity.  Induction on `i` gives the residue inequality
+  `q % p^i + q' % p^i + 1 ≤ p^i` for all `i ≤ k`, so no level `1 ≤ i ≤ k` carries.
+* (S11) uses no shift identity either.  On one high fiber the map `a ↦ a % p` is injective
+  (`card_image_mod_of_div_eq`) and its values lie in the interval `(h, p)`, which has `h`
+  elements.
 -/
 
 namespace HighStepLeaf

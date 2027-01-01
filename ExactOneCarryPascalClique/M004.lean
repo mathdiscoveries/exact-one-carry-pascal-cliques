@@ -23,9 +23,18 @@ open _root_.ExactOneCarryPascalClique
 /-!
 # Carry-in digit shift
 
-Goal-connected helpers for the high-last-digit leaves `zk_self_compatible_step_high` and
-`zk_step_high`: when the last digits `u, u'` of `p * t + u` and `p * t' + u'` carry
-(`p ≤ u + u'`), the remaining carries are those of `t + t' + 1` (carry-in one).
+When the last digits `u, u'` of `p * t + u` and `p * t' + u'` carry (`p ≤ u + u'`), the
+remaining carries are those of `t + t' + 1` (carry-in one).
+
+The proof of the main theorem does not use the theorems of this module. It uses the same
+definition and the same shift from `M006`: `M006.carryCountIn` and `M006.carryCount_shift_carry`.
+* `zk_self_compatible_step_high` in `Main.lean` calls the theorem of that name in `M007`, which
+  applies `M006.self_compatible_clique_bound`; the proof of that bound uses the `M006` shift.
+* `zk_step_high` in `Main.lean` applies the same bound directly, and reaches the `M006` shift
+  also through `M008.zk_Qhi_pairwise`, `M008.zk_cross_fiber_sum`, `M009.zk_hiQuot_card_le` and
+  `M010.zk_cross_fiber_shrunk`.
+
+Only `M005` uses `carryCountIn` of this module.
 -/
 
 namespace CarryInShift

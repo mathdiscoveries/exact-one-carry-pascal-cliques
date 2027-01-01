@@ -28,14 +28,13 @@ namespace ExactOneCarryPascalClique.Mod.M011
 open _root_.ExactOneCarryPascalClique
 
 /-!
-# Digit-folding equality witness and `k = 1` base helpers
+# Digit-folding equality witness and `k = 1` base lemmas
 
-Closes the leaf chain used by `zk_step_high` in `Main.lean`:
-* `zk_carryCountIn_comm'`, `zk_hiQuot_full_maximal'`, `zk_hiQuot_full_zero'`,
-  `zk_hiQuot_full_witness'` (the skeleton's (S9m)/(S9a)/(S9) with the unknown constant
-  `Finset.exists_ne_of_one_lt_card` replaced by Mathlib's `Finset.exists_mem_ne`);
-* `zk_base_k_one'`, `zk_self_compatible_one'` (the `k = 1` / `m = 1` bases), promoted so
-  `frontier/SpecialCases.lean` needs no local helper copies.
+The private lemmas of `Main.lean` with the same names, without the prime, call these theorems:
+* `zk_carryCountIn_comm'`, `zk_hiQuot_full_maximal'` (S9m), `zk_hiQuot_full_zero'` (S9a) and
+  `zk_hiQuot_full_witness'` (S9); `zk_step_high` uses the last one;
+* `zk_base_pair_sum'`, `zk_base_k_one'`, `zk_carry_one_digit'` and `zk_self_compatible_one'`,
+  for the bases `k = 1` of the main induction and `m = 1` of the self-compatible bound.
 -/
 
 @[expose] public section

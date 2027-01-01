@@ -24,7 +24,9 @@ open _root_.ExactOneCarryPascalClique
 
 If the last digits `u, u'` of `p t + u` and `p t' + u'` satisfy `u + u' < p`, then there is no
 carry at digit 0 and the carries of the sum are exactly the carries of `t + t'`, shifted by
-one level. This is the engine of the low-last-digit inductive step `zk_step_low`.
+one level (`carryCount_shift`). `M006`, `M008`, `M009` and `M010` use this theorem. For the
+low-last-digit steps `zk_self_compatible_step_low` and `zk_step_low`, `Main.lean` proves the
+same shift again as the private `zk_carryCount_shift`; it does not use `step_low` below.
 -/
 
 namespace DigitShift
@@ -88,10 +90,13 @@ theorem carryCount_shift {p : ℕ} (hp : 0 < p) (k t t' u u' : ℕ) (hu : u + u'
     · exact h0
 
 /-- **Inductive step, low-last-digit case.** If every element of an exact-one clique in
-`[0, p^(k+1))` has last digit `≤ h`, then given the bound `f(k)` for `k`-digit cliques and the
-self-compatible bound `h (h+1)^(k-1)`, we get `|A| ≤ f(k+1)`.
+`[0, p^(k+1))` has last digit `≤ h`, where `p = 2h + 1`, then given the bound
+`f(k) = h (h+1)^(k-1) + 1` for `k`-digit cliques and the self-compatible bound
+`h (h+1)^(k-1)`, we get `|A| ≤ f(k+1)`.
 Proof: truncations `T = A / p` form a `k`-digit clique; fibers over non-self-compatible
-truncations are singletons, all fibers have size `≤ h + 1`; so `|A| ≤ |T| + h |S|`. -/
+truncations are singletons, all fibers have size `≤ h + 1`; so `|A| ≤ |T| + h |S|`,
+where `S` is the set of self-compatible truncations.
+`Main.lean` proves this step again as the private `zk_step_low`. -/
 theorem step_low (p k : ℕ) (hp : p.Prime) (hodd : Odd p) (hk : 1 ≤ k)
     (ih : ∀ B : Finset ℕ, ExactOneCarryPascalClique.IsExactOnePascalClique p k B →
       B.card ≤ ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1)

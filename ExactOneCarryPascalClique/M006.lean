@@ -23,16 +23,19 @@ namespace ExactOneCarryPascalClique.Mod.M006
 open _root_.ExactOneCarryPascalClique
 
 /-!
-# Self-compatible clique bound via lowest-digit fibers ([redacted], `helpers`)
+# Self-compatible clique bound via lowest-digit fibers
 
-Closes the self-compatible bound used by the low-last-digit branch
-(`zk_self_compatible_clique_bound` / leaf B1 `zk_sc_coloring` in `Main.lean`)
-directly, without a colouring:
+Proves the self-compatible bound `self_compatible_clique_bound`. It is used twice:
+* `M007` applies it in the high-last-digit case of the induction step of
+  `zk_self_compatible_clique_bound` in `Main.lean`, which supplies the hypothesis `hsc` of
+  `zk_step_low`;
+* `zk_step_high` in `Main.lean` applies it directly.
 
-for `p = 2h + 1`, every `T ⊆ [0, p^m)` whose distinct pairs have exactly one carry and whose
-elements satisfy `carries(t, t) = 1` has `|T| ≤ h (h + 1)^(m - 1)`.
+For `p = 2h + 1` and `m ≥ 1`, every `T ⊆ [0, p^m)` whose distinct pairs have exactly one carry
+and whose elements satisfy `carries(t, t) = 1` has `|T| ≤ h (h + 1)^(m - 1)`.
 
-Proof (induction on `m`, split on the last digit `u = t % p`):
+Proof (induction on `m`; for `m = 1` every element lies in `(h, p)`; for `m ≥ 2` split on the
+last digit `u = t % p`):
 * `L` (`u ≤ h`): truncations `S = L / p` form a self-compatible clique of length `m - 1`;
 * `H` (`u > h`): the truncation `z` of a high element has `z + z + 1` carry-free, and for each
   fixed last digit there are at most `h (h + 1)^(m - 2)` such `z` (`card_noCarryIn_le`);
@@ -482,7 +485,8 @@ theorem sc_clique_bound_core {p h : ℕ} (hph : 2 * h + 1 = p) :
       omega
 
 /-- **Self-compatible clique bound** (same statement as `zk_self_compatible_clique_bound` in
-`Main.lean`; closes leaf B1's only use). -/
+`Main.lean`; called by `M007.zk_self_compatible_step_high` and by `zk_step_high` in
+`Main.lean`). -/
 theorem self_compatible_clique_bound (p m : ℕ) (hp : p.Prime) (hodd : Odd p)
     (hm : 1 ≤ m) (T : Finset ℕ) (hT : IsExactOnePascalClique p m T)
     (hself : ∀ t ∈ T, carryCount p (m + 1) t t = 1) :

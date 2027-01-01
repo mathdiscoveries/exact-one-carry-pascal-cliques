@@ -24,10 +24,10 @@ namespace ExactOneCarryPascalClique.Mod.M007
 open _root_.ExactOneCarryPascalClique
 
 /-!
-# closing leaf `zk_self_compatible_step_high`
+# High-last-digit case `zk_self_compatible_step_high`
 
-The verified ledger already contains the full self-compatible clique bound
-`M006.FiberBound.self_compatible_clique_bound` (lowest-digit fibers + fiber-sum inequality).
+`M006.FiberBound.self_compatible_clique_bound` (lowest-digit fibers + fiber-sum inequality) is
+already the full self-compatible clique bound.
 Applied at length `m + 1`, it closes the high-last-digit branch of the self-compatible
 induction step outright (the inductive hypothesis and `hH` are not needed).
 -/
@@ -38,7 +38,8 @@ open ExactOneCarryPascalClique
 open ExactOneCarryPascalClique.Mod.M001.ExactOneCarryPascalClique
   (carryCount)
 
-/-- Leaf `zk_self_compatible_step_high` of `Main.lean`, same signature. -/
+/-- The private lemma `zk_self_compatible_step_high` of `Main.lean` has the same statement and
+calls this theorem. -/
 theorem zk_self_compatible_step_high (p m : ℕ) (hp : p.Prime) (hodd : Odd p) (hm : 1 ≤ m)
     (_ih : ∀ T : Finset ℕ, IsExactOnePascalClique p m T →
       (∀ t ∈ T, carryCount p (m + 1) t t = 1) →

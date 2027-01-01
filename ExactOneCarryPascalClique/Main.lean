@@ -335,7 +335,9 @@ theorem sharpness_top_digit_family (p k : ℕ) (hp : p.Prime) (hodd : Odd p) (hk
 /-- Structural obstruction (`0 sorry`): at `(p, k) = (3, 3)`, the 5-element clique
 `{10, 11, 14, 18, 21}` (`101_3, 102_3, 112_3, 200_3, 210_3`) achieves the maximum `5` while
 containing three elements `< 2 * 3^2 = 18` whose mutual additions carry at digit `0` rather than
-the top digit `2`. -/
+the top digit `2`. The statement gives the size, the clique property and the count below `18`.
+That `5` is the maximum is `exact_one_carry_pascal_clique_bound`, and the carry positions are a
+check by hand. -/
 theorem obstruction_non_top_carry_p3_k3 :
     ({10, 11, 14, 18, 21} : Finset ℕ).card = 5 ∧
       IsExactOnePascalClique 3 3 {10, 11, 14, 18, 21} ∧
@@ -379,7 +381,7 @@ private lemma zk_base_k_one (p : ℕ) (hp : p.Prime) (hodd : Odd p) (A : Finset 
     (hA : IsExactOnePascalClique p 1 A) : A.card ≤ (p - 1) / 2 + 1 :=
   ExactOneCarryPascalClique.Mod.M011.ExactOneCarryPascalClique.CloseHelper.zk_base_k_one' p hp hodd A hA
 
--- Digit-shift helpers (same as helper helpers `DigitShift`, 0 sorry).
+-- Digit-shift lemmas, with the same statements as in `M003.DigitShift` (0 sorry).
 private lemma zk_mod_pow_succ_shift {p : ℕ} (hp : 0 < p) (t u i : ℕ) (hu : u < p) :
     (p * t + u) % p ^ (i + 1) = p * (t % p ^ i) + u := by
   have hq : 0 < p ^ i := pow_pos hp i
@@ -436,12 +438,8 @@ private theorem zk_carryCount_shift {p : ℕ} (hp : 0 < p) (k t t' u u' : ℕ) (
       omega
     · exact h0
 
-/-- Self-compatible clique bound.
--- Proof idea: induction on `m` splitting on the last digit `u` of `t`: if `u > h` the
--- carry is at digit 0 so `2 (t / p) + 1` is carry-free; if `u ≤ h` then `t / p` is again
--- self-compatible; fiber weights `h + 1` and `1`.
--- Strictly easier than target because: extra hypothesis `carries(t, t) = 1` on every
--- element removes the `+1` anchor term and pins the carry structure of each element. -/
+/-- One-digit carry: for one-digit `a, b`, exactly one carry forces `a + b ≥ p`
+(`M011.zk_carry_one_digit'`). -/
 private lemma zk_carry_one_digit {p a b : ℕ} (ha : a < p) (hb : b < p)
     (h1 : carryCount p (1 + 1) a b = 1) : p ≤ a + b :=
   ExactOneCarryPascalClique.Mod.M011.ExactOneCarryPascalClique.CloseHelper.zk_carry_one_digit' ha hb h1
@@ -454,11 +452,11 @@ private lemma zk_self_compatible_one (p : ℕ) (hodd : Odd p) (T : Finset ℕ)
     T.card ≤ (p - 1) / 2 :=
   ExactOneCarryPascalClique.Mod.M011.ExactOneCarryPascalClique.CloseHelper.zk_self_compatible_one' p hodd T hT hself
 
-/-- Self-compatible bound, high-digit inductive step `m → m + 1`:
-splits `T` by least significant base-`p` digit `u`, applies the digit-shift
-recurrence on low-digit fibers (`u ≤ (p - 1) / 2`), and discharges the
-high-digit (`u > (p - 1) / 2`) cross-fiber charging argument via `M007.lean`
-and `M006.lean`. -/
+/-- Self-compatible bound, inductive step `m → m + 1` when some element of `T` has last digit
+`> (p - 1) / 2`. It calls the theorem of the same name in `M007.lean`, which applies the full
+bound `M006.self_compatible_clique_bound` at length `m + 1`; the inductive hypothesis `ih` and
+`hH` are not used. The split of `T` by last digit, the carry shifts and the cross-fiber count
+are in `M006.lean`. -/
 private lemma zk_self_compatible_step_high (p m : ℕ) (hp : p.Prime) (hodd : Odd p) (hm : 1 ≤ m)
     (ih : ∀ T : Finset ℕ, IsExactOnePascalClique p m T →
       (∀ t ∈ T, carryCount p (m + 1) t t = 1) →
@@ -553,6 +551,8 @@ private lemma zk_self_compatible_step (p m : ℕ) (hp : p.Prime) (hodd : Odd p) 
   · push Not at hH
     exact zk_self_compatible_step_low p m hp hodd ih T hT hself hH hm
 
+-- Self-compatible clique bound. Induction on `m`: the base is `zk_self_compatible_one`, and the
+-- step splits on whether some element has last digit `> (p - 1) / 2`.
 private lemma zk_self_compatible_clique_bound (p m : ℕ) (hp : p.Prime) (hodd : Odd p)
     (hm : 1 ≤ m) (T : Finset ℕ) (hT : IsExactOnePascalClique p m T)
     (hself : ∀ t ∈ T, carryCount p (m + 1) t t = 1) :
@@ -564,9 +564,9 @@ private lemma zk_self_compatible_clique_bound (p m : ℕ) (hp : p.Prime) (hodd :
 /-- Inductive step, low-last-digit case.
 -- Proof idea: map `a ↦ a / p`; same-fiber pairs have low digits summing `≤ 2h < p`, so the
 -- carry comes from `t + t`, making `t` self-compatible; fibers have size `≤ h + 1`.
--- Count: `|A| ≤ (h + 1) · #selfcompat + #other ≤ (h + 1) h (h+1)^(k-1) ... ≤ f(k + 1)`.
--- Strictly easier than target because: extra hypothesis `a % p ≤ h` for all `a ∈ A`, plus
--- the inductive hypothesis at `k` and the self-compatible bound at `k` are given. -/
+-- Count, with `M = h (h + 1)^(k - 1)`: `|A| ≤ (h + 1) · #selfcompat + #other`, where
+-- `#selfcompat ≤ M` and `#selfcompat + #other ≤ M + 1`, so `|A| ≤ (h + 1) M + 1`.
+-- The bound at `k` (`ih`) and the self-compatible bound at `k` (`hsc`) are hypotheses. -/
 private lemma zk_step_low (p k : ℕ) (hp : p.Prime) (hodd : Odd p) (hk : 1 ≤ k)
     (ih : ∀ B : Finset ℕ, IsExactOnePascalClique p k B →
       B.card ≤ ((p - 1) / 2) * ((p + 1) / 2) ^ (k - 1) + 1)
@@ -669,11 +669,13 @@ private lemma zk_step_low (p k : ℕ) (hp : p.Prime) (hodd : Odd p) (hk : 1 ≤ 
 
 Write `a = p q + u` (`u = a % p`, `q = a / p`), `p = 2h + 1`, `M = h (h + 1)^(k - 1)`.
 `loPart` / `hiPart` split `A` by `u ≤ h` / `u > h`; `loFib q` / `hiFib q` are the fibers over
-`q`; `Qlo` / `Qhi` are their images under `· / p`.  Invariants (all in the Ledger except S9):
+`q`; `Qlo` / `Qhi` are the images of `loPart` / `hiPart` under `· / p`.  Invariants:
 * `Qlo` is an exact-one clique of length `k` (`M008.zk_Qlo_clique`), so `|Qlo| ≤ M + 1`;
-  `T = {q : |loFib q| ≥ 2}` is self-compatible (`M008.zk_T_selfcompat`), so `|T| ≤ M`;
+  `T = {q : |loFib q| ≥ 2}` is self-compatible (`M008.zk_T_selfcompat`), so `|T| ≤ M`
+  (`M006.self_compatible_clique_bound`);
 * `Qhi` is pairwise `carriesIn = 0` (`M008.zk_Qhi_pairwise`); digit folding gives
-  `|Qhi| ≤ M + 1` (`M009.zk_hiQuot_card_le`); equality forces the structure (S9) below;
+  `|Qhi| ≤ M + 1` (`M009.zk_hiQuot_card_le`); equality forces the structure (S9)
+  (`M011.zk_hiQuot_full_witness'`);
 * `|loFib q| + |hiFib q'| ≤ h + 1` (`M008.zk_cross_fiber_sum`), sharpened to `≤ h` by
   `M010.zk_cross_fiber_shrunk` in presence of the (S9) witnesses;
 * the numeric count `M009.zk_fold_count` gives `|A| ≤ (h + 1) M + 1`. -/
@@ -718,8 +720,8 @@ private lemma zk_carryCountIn_comm (p B a b : ℕ) :
     carryCountIn p B a b = carryCountIn p B b a :=
   ExactOneCarryPascalClique.Mod.M011.ExactOneCarryPascalClique.CloseHelper.zk_carryCountIn_comm' p B a b
 
-/-- (S9m) Maximality of an extremal carry-in-free set (0 sorry): no `q ∉ Z` with
-`carriesIn(q, z) = 0` for all `z ∈ Z` exists, since `insert q Z` would violate
+/-- (S9m) Maximality of an extremal carry-in-free set (0 sorry): no `q ∉ Z` with `q < p^k`
+and `carriesIn(q, z) = 0` for all `z ∈ Z` exists, since `insert q Z` would violate
 `M009.zk_hiQuot_card_le`. -/
 private lemma zk_hiQuot_full_maximal {p h : ℕ} (hph : 2 * h + 1 = p) (k : ℕ) (hk : 1 ≤ k)
     (Z : Finset ℕ) (hlt : ∀ z ∈ Z, z < p ^ k)
@@ -740,8 +742,9 @@ private lemma zk_hiQuot_full_zero {p h : ℕ} (hph : 2 * h + 1 = p) (k : ℕ) (h
   ExactOneCarryPascalClique.Mod.M011.ExactOneCarryPascalClique.CloseHelper.zk_hiQuot_full_zero' hph k hk Z hlt hZ hfull
 
 /-- (S9) Equality structure of the digit folding (0 sorry): `0 ∈ Z` by (S9a); a `q ∈ Z` with
-a digit `> h` carries against itself (`M009.zk_carryIn_self_of_bigDigit`), and a `q ∉ Z`
-carries against some `z ∈ Z` by maximality (S9m). -/
+a digit `> h` carries against itself with carry-in one (`M009.zk_carryIn_self_of_bigDigit`),
+and a `q ∉ Z` with `q < p^k` carries with carry-in one against some `z ∈ Z` by maximality
+(S9m). -/
 private lemma zk_hiQuot_full_witness {p h : ℕ} (hph : 2 * h + 1 = p) (k : ℕ) (hk : 1 ≤ k)
     (Z : Finset ℕ) (hlt : ∀ z ∈ Z, z < p ^ k)
     (hZ : ∀ z ∈ Z, ∀ z' ∈ Z, z ≠ z' → carryCountIn p (k + 1) z z' = 0)

@@ -27,18 +27,18 @@ namespace ExactOneCarryPascalClique.Mod.M010
 open _root_.ExactOneCarryPascalClique
 
 /-!
-# sharpened cross-fiber sum (`zk_cross_fiber_shrunk`, leaf S6)
+# sharpened cross-fiber sum (`zk_cross_fiber_shrunk`, S6)
 
-Closes (S6) `zk_cross_fiber_shrunk` of `Main.lean`, stated with
-`loPart` / `hiPart` / `loFib` / `hiFib` unfolded (definitionally equal), so
-`exact CrossFiberShrink.zk_cross_fiber_shrunk ...` closes the leaf.
+Proves (S6) `zk_cross_fiber_shrunk`, which `zk_step_high` in `Main.lean` calls.  The definitions
+`loPart` / `hiPart` / `loFib` / `hiFib` of `Main.lean` are unfolded in its statement.
 
 Mechanism.  Let `F` be the last digits of the low fiber over `q` and `U` those of the high
 fiber over `q''`.
 * The witness `c₀ ∈ A` with `c₀ / p = 0` and last digit `> h` forbids digit `0` in `F`:
   a non-carrying last digit would give `carries(q, 0) = 1`, but `carries(q, 0) = 0`.
-* The witness `c' ∈ A` over `q'` with `carriesIn(q, q') ≥ 1` forbids a carrying last digit,
-  which would give `carries = carriesIn(q, q') + 1 ≥ 2`; so every `x ∈ F` has `x ≤ h - 1`.
+* The witness `c' ∈ A` over `q'`, with last digit `> h` and `carriesIn(q, q') ≥ 1`, forbids a
+  carrying last digit, which would give `carries = carriesIn(q, q') + 1 ≥ 2`; since `h` plus a
+  digit `> h` carries, every `x ∈ F` has `x ≤ h - 1`.
 * A low/high pair over `(q, q'')` either never carries (`carries(q, q'') = 1`) or always
   carries (`carriesIn(q, q'') = 0`), since `carries ≤ carriesIn`.
 The interval count `fiber_sum_inner` inside `[1, h - 1] × (h, p)` then gives `|F| + |U| ≤ h`.

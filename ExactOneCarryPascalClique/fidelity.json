@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "ExactOneCarryPascalClique",
   "spec_module": "Challenge",
-  "sources_sha256": "049d8f8cbc0e0d273582dd545ae5757e00ce157ff604bb65f8684413fcb478ad",
+  "sources_sha256": "1a6bf86eb27ad048845a214e1e019429e6762e8547775fe98d7d7e081428bd45",
   "verdict": "PASS",
   "blocking_reds": 0,
   "scope": {
@@ -130,5 +130,6 @@
       "fidelity": "exact",
       "notes": "Finset ℕ excludes duplicate members. Every member is strictly below p^k. Both orders of each unequal pair use Nat.choose (a+b) a. No prime, parity, size or self-pair constraint is added. The tests at (3,1) accept {1,2} and reject {0,1}."
     }
-  ]
+  ],
+  "shipped_source_files": 16
 }

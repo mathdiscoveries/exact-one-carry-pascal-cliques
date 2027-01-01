@@ -21,9 +21,10 @@ open _root_.ExactOneCarryPascalClique
 /-!
 # Digit relaxation of the exact-one-carry condition
 
-Exactly one carry in base-`p` addition of `a, b < p^k` implies that there is exactly one
-digit position `i < k` with `digit_i(a) + digit_i(b) ≥ p`.  This reduces the target to a
-purely coordinate-wise ("relaxed") clique problem on digit vectors.
+Exactly one carry at levels `1, …, k` in the base-`p` addition of `a` and `b` (`p ≥ 2`)
+implies that there is exactly one digit position `i < k` with `digit_i(a) + digit_i(b) ≥ p`.
+The proof of the main theorem does not go through this reduction to digit vectors. From this
+module it uses only `mod_pow_succ_eq`, in `M009.zk_carryIn_self_of_bigDigit`.
 -/
 
 namespace DigitRelax
